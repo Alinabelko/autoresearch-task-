@@ -1,0 +1,3703 @@
+{
+  "case_id": "01_light",
+  "fleet": [
+    {
+      "id": "G01",
+      "name": "ГАЗель #1",
+      "type": "gazelle",
+      "max_kg": 1500,
+      "max_m3": 12.0,
+      "max_kmh": 60,
+      "rub_km": 30.0,
+      "driver_rub_h": 500.0,
+      "overtime_rub_h": 1000.0,
+      "shift_duration_min": 720,
+      "shift_start_bounds": [
+        "06:00",
+        "12:00"
+      ]
+    },
+    {
+      "id": "G02",
+      "name": "ГАЗель #2",
+      "type": "gazelle",
+      "max_kg": 1500,
+      "max_m3": 12.0,
+      "max_kmh": 60,
+      "rub_km": 30.0,
+      "driver_rub_h": 500.0,
+      "overtime_rub_h": 1000.0,
+      "shift_duration_min": 720,
+      "shift_start_bounds": [
+        "06:00",
+        "12:00"
+      ]
+    },
+    {
+      "id": "G03",
+      "name": "ГАЗель #3",
+      "type": "gazelle",
+      "max_kg": 1500,
+      "max_m3": 12.0,
+      "max_kmh": 60,
+      "rub_km": 30.0,
+      "driver_rub_h": 500.0,
+      "overtime_rub_h": 1000.0,
+      "shift_duration_min": 720,
+      "shift_start_bounds": [
+        "06:00",
+        "12:00"
+      ]
+    },
+    {
+      "id": "G04",
+      "name": "ГАЗель #4",
+      "type": "gazelle",
+      "max_kg": 1500,
+      "max_m3": 12.0,
+      "max_kmh": 60,
+      "rub_km": 30.0,
+      "driver_rub_h": 500.0,
+      "overtime_rub_h": 1000.0,
+      "shift_duration_min": 720,
+      "shift_start_bounds": [
+        "06:00",
+        "12:00"
+      ]
+    },
+    {
+      "id": "T05",
+      "name": "Фура #1",
+      "type": "truck",
+      "max_kg": 5000,
+      "max_m3": 32.0,
+      "max_kmh": 45,
+      "rub_km": 50.0,
+      "driver_rub_h": 650.0,
+      "overtime_rub_h": 1300.0,
+      "shift_duration_min": 720,
+      "shift_start_bounds": [
+        "06:00",
+        "12:00"
+      ]
+    },
+    {
+      "id": "T06",
+      "name": "Фура #2",
+      "type": "truck",
+      "max_kg": 5000,
+      "max_m3": 32.0,
+      "max_kmh": 45,
+      "rub_km": 50.0,
+      "driver_rub_h": 650.0,
+      "overtime_rub_h": 1300.0,
+      "shift_duration_min": 720,
+      "shift_start_bounds": [
+        "06:00",
+        "12:00"
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "id": "SPB-20260511-0056",
+      "pickup": "PARNAS",
+      "delivery": "PULKOVO",
+      "pickup_name": "Хаб «Парнас»",
+      "delivery_name": "Терминал «Пулково-Карго»",
+      "pickup_window": [
+        "2026-05-11T07:14",
+        "2026-05-11T07:59"
+      ],
+      "delivery_window": [
+        "2026-05-11T08:48",
+        "2026-05-11T09:18"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 3200,
+      "volume_m3": 15.84,
+      "price_rub": 6100.0
+    },
+    {
+      "id": "SPB-20260511-0025",
+      "pickup": "BUKHARESTSKAYA",
+      "delivery": "FINLYANDSKY",
+      "pickup_name": "Бухарестская / Волковская",
+      "delivery_name": "пл. Ленина / Финляндский",
+      "pickup_window": [
+        "2026-05-11T07:33",
+        "2026-05-11T08:18"
+      ],
+      "delivery_window": [
+        "2026-05-11T08:31",
+        "2026-05-11T09:16"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 250,
+      "volume_m3": 1.24,
+      "price_rub": 4600.0
+    },
+    {
+      "id": "SPB-20260511-0029",
+      "pickup": "LADOZHSKAYA",
+      "delivery": "NOVOCHERKASSKAYA",
+      "pickup_name": "Ладожская / Ржевка",
+      "delivery_name": "Новочеркасская / Охта",
+      "pickup_window": [
+        "2026-05-11T08:05",
+        "2026-05-11T09:05"
+      ],
+      "delivery_window": [
+        "2026-05-11T08:37",
+        "2026-05-11T09:37"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 50,
+      "volume_m3": 0.15,
+      "price_rub": 3800.0
+    },
+    {
+      "id": "SPB-20260511-0040",
+      "pickup": "PREDPORTOVAYA",
+      "delivery": "NOVOCHERKASSKAYA",
+      "pickup_name": "Депо «Предпортовая»",
+      "delivery_name": "Новочеркасская / Охта",
+      "pickup_window": [
+        "2026-05-11T08:23",
+        "2026-05-11T09:08"
+      ],
+      "delivery_window": [
+        "2026-05-11T09:39",
+        "2026-05-11T10:24"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 50,
+      "volume_m3": 0.18,
+      "price_rub": 4300.0
+    },
+    {
+      "id": "SPB-20260511-0046",
+      "pickup": "SHUSHARY",
+      "delivery": "LENINSKY",
+      "pickup_name": "Хаб «Шушары»",
+      "delivery_name": "Ленинский проспект",
+      "pickup_window": [
+        "2026-05-11T08:37",
+        "2026-05-11T09:37"
+      ],
+      "delivery_window": [
+        "2026-05-11T09:22",
+        "2026-05-11T10:22"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 50,
+      "volume_m3": 0.19,
+      "price_rub": 6600.0
+    },
+    {
+      "id": "SPB-20260511-0033",
+      "pickup": "PARNAS",
+      "delivery": "MOSKOVSKAYA",
+      "pickup_name": "Хаб «Парнас»",
+      "delivery_name": "Московская / пл. Победы",
+      "pickup_window": [
+        "2026-05-11T08:46",
+        "2026-05-11T09:46"
+      ],
+      "delivery_window": [
+        "2026-05-11T10:03",
+        "2026-05-11T10:33"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 2200,
+      "volume_m3": 10.05,
+      "price_rub": 5000.0
+    },
+    {
+      "id": "SPB-20260511-0037",
+      "pickup": "PREDPORTOVAYA",
+      "delivery": "RYBATSKOE",
+      "pickup_name": "Депо «Предпортовая»",
+      "delivery_name": "Рыбацкое / Обухово",
+      "pickup_window": [
+        "2026-05-11T08:48",
+        "2026-05-11T09:48"
+      ],
+      "delivery_window": [
+        "2026-05-11T09:30",
+        "2026-05-11T10:00"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 800,
+      "volume_m3": 4.73,
+      "price_rub": 1500.0
+    },
+    {
+      "id": "SPB-20260511-0036",
+      "pickup": "LADOZHSKAYA",
+      "delivery": "PETRODVORETS",
+      "pickup_name": "Ладожская / Ржевка",
+      "delivery_name": "Стрельна / Петергофское ш.",
+      "pickup_window": [
+        "2026-05-11T08:55",
+        "2026-05-11T09:55"
+      ],
+      "delivery_window": [
+        "2026-05-11T10:28",
+        "2026-05-11T11:13"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 120,
+      "volume_m3": 0.44,
+      "price_rub": 2600.0
+    },
+    {
+      "id": "SPB-20260511-0049",
+      "pickup": "BUKHARESTSKAYA",
+      "delivery": "LADOZHSKAYA",
+      "pickup_name": "Бухарестская / Волковская",
+      "delivery_name": "Ладожская / Ржевка",
+      "pickup_window": [
+        "2026-05-11T08:59",
+        "2026-05-11T09:59"
+      ],
+      "delivery_window": [
+        "2026-05-11T09:53",
+        "2026-05-11T10:38"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 20,
+      "volume_m3": 0.13,
+      "price_rub": 6300.0
+    },
+    {
+      "id": "SPB-20260511-0058",
+      "pickup": "PULKOVO",
+      "delivery": "CHERNYSHEVSKAYA",
+      "pickup_name": "Терминал «Пулково-Карго»",
+      "delivery_name": "Чернышевская / Таврический",
+      "pickup_window": [
+        "2026-05-11T09:07",
+        "2026-05-11T10:07"
+      ],
+      "delivery_window": [
+        "2026-05-11T10:21",
+        "2026-05-11T11:06"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 3200,
+      "volume_m3": 10.88,
+      "price_rub": 2100.0
+    },
+    {
+      "id": "SPB-20260511-0021",
+      "pickup": "YANINO",
+      "delivery": "KOLPINO",
+      "pickup_name": "Хаб «Янино»",
+      "delivery_name": "Колпино (промзона)",
+      "pickup_window": [
+        "2026-05-11T09:11",
+        "2026-05-11T09:56"
+      ],
+      "delivery_window": [
+        "2026-05-11T10:38",
+        "2026-05-11T11:23"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 2200,
+      "volume_m3": 11.89,
+      "price_rub": 2100.0
+    },
+    {
+      "id": "SPB-20260511-0035",
+      "pickup": "PULKOVO",
+      "delivery": "PROSVESHCHENIYA",
+      "pickup_name": "Терминал «Пулково-Карго»",
+      "delivery_name": "пр. Просвещения / Озерки",
+      "pickup_window": [
+        "2026-05-11T09:13",
+        "2026-05-11T10:43"
+      ],
+      "delivery_window": [
+        "2026-05-11T10:30",
+        "2026-05-11T11:00"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 450,
+      "volume_m3": 1.58,
+      "price_rub": 2700.0
+    },
+    {
+      "id": "SPB-20260511-0014",
+      "pickup": "SHUSHARY",
+      "delivery": "BUKHARESTSKAYA",
+      "pickup_name": "Хаб «Шушары»",
+      "delivery_name": "Бухарестская / Волковская",
+      "pickup_window": [
+        "2026-05-11T09:16",
+        "2026-05-11T10:01"
+      ],
+      "delivery_window": [
+        "2026-05-11T10:11",
+        "2026-05-11T10:56"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 800,
+      "volume_m3": 4.42,
+      "price_rub": 5800.0
+    },
+    {
+      "id": "SPB-20260511-0050",
+      "pickup": "RYBATSKOE",
+      "delivery": "AVTOVO",
+      "pickup_name": "Рыбацкое / Обухово",
+      "delivery_name": "Автово / Морской порт",
+      "pickup_window": [
+        "2026-05-11T09:18",
+        "2026-05-11T10:03"
+      ],
+      "delivery_window": [
+        "2026-05-11T10:17",
+        "2026-05-11T10:47"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 450,
+      "volume_m3": 1.57,
+      "price_rub": 6100.0
+    },
+    {
+      "id": "SPB-20260511-0060",
+      "pickup": "SHUSHARY",
+      "delivery": "LENINSKY",
+      "pickup_name": "Хаб «Шушары»",
+      "delivery_name": "Ленинский проспект",
+      "pickup_window": [
+        "2026-05-11T09:39",
+        "2026-05-11T11:09"
+      ],
+      "delivery_window": [
+        "2026-05-11T10:21",
+        "2026-05-11T11:51"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 250,
+      "volume_m3": 0.82,
+      "price_rub": 6900.0
+    },
+    {
+      "id": "SPB-20260511-0024",
+      "pickup": "POLYUSTROVO",
+      "delivery": "PROSVESHCHENIYA",
+      "pickup_name": "Полюстрово / Пискарёвка",
+      "delivery_name": "пр. Просвещения / Озерки",
+      "pickup_window": [
+        "2026-05-11T09:40",
+        "2026-05-11T11:10"
+      ],
+      "delivery_window": [
+        "2026-05-11T10:39",
+        "2026-05-11T11:39"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 1300,
+      "volume_m3": 6.91,
+      "price_rub": 5900.0
+    },
+    {
+      "id": "SPB-20260511-0016",
+      "pickup": "POLYUSTROVO",
+      "delivery": "TEKHNOLOGICHESKY",
+      "pickup_name": "Полюстрово / Пискарёвка",
+      "delivery_name": "Технологический ин-т / Обводный",
+      "pickup_window": [
+        "2026-05-11T09:44",
+        "2026-05-11T10:29"
+      ],
+      "delivery_window": [
+        "2026-05-11T10:38",
+        "2026-05-11T11:08"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 2200,
+      "volume_m3": 9.73,
+      "price_rub": 5200.0
+    },
+    {
+      "id": "SPB-20260511-0047",
+      "pickup": "PULKOVO",
+      "delivery": "MURINO",
+      "pickup_name": "Терминал «Пулково-Карго»",
+      "delivery_name": "Мурино / Девяткино",
+      "pickup_window": [
+        "2026-05-11T09:48",
+        "2026-05-11T11:18"
+      ],
+      "delivery_window": [
+        "2026-05-11T11:19",
+        "2026-05-11T12:04"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 3200,
+      "volume_m3": 14.35,
+      "price_rub": 3700.0
+    },
+    {
+      "id": "SPB-20260511-0051",
+      "pickup": "PREDPORTOVAYA",
+      "delivery": "ELIZAROVSKAYA",
+      "pickup_name": "Депо «Предпортовая»",
+      "delivery_name": "Елизаровская / Ломоносовская",
+      "pickup_window": [
+        "2026-05-11T10:09",
+        "2026-05-11T11:09"
+      ],
+      "delivery_window": [
+        "2026-05-11T11:01",
+        "2026-05-11T12:31"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 1300,
+      "volume_m3": 7.6,
+      "price_rub": 6700.0
+    },
+    {
+      "id": "SPB-20260511-0055",
+      "pickup": "RYBATSKOE",
+      "delivery": "PULKOVO",
+      "pickup_name": "Рыбацкое / Обухово",
+      "delivery_name": "Терминал «Пулково-Карго»",
+      "pickup_window": [
+        "2026-05-11T10:09",
+        "2026-05-11T11:39"
+      ],
+      "delivery_window": [
+        "2026-05-11T11:08",
+        "2026-05-11T11:38"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 120,
+      "volume_m3": 0.5,
+      "price_rub": 4000.0
+    },
+    {
+      "id": "SPB-20260511-0057",
+      "pickup": "PARNAS",
+      "delivery": "BEGOVAYA",
+      "pickup_name": "Хаб «Парнас»",
+      "delivery_name": "Беговая / Лахта",
+      "pickup_window": [
+        "2026-05-11T10:32",
+        "2026-05-11T11:17"
+      ],
+      "delivery_window": [
+        "2026-05-11T11:24",
+        "2026-05-11T11:54"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 800,
+      "volume_m3": 2.88,
+      "price_rub": 4100.0
+    },
+    {
+      "id": "SPB-20260511-0006",
+      "pickup": "PULKOVO",
+      "delivery": "BOLSHEVIKOV",
+      "pickup_name": "Терминал «Пулково-Карго»",
+      "delivery_name": "пр. Большевиков / Дыбенко",
+      "pickup_window": [
+        "2026-05-11T10:38",
+        "2026-05-11T11:38"
+      ],
+      "delivery_window": [
+        "2026-05-11T11:44",
+        "2026-05-11T13:14"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 800,
+      "volume_m3": 2.52,
+      "price_rub": 6900.0
+    },
+    {
+      "id": "SPB-20260511-0011",
+      "pickup": "PROLETARSKAYA",
+      "delivery": "NEVSKY",
+      "pickup_name": "Пролетарская / Обуховская",
+      "delivery_name": "Невский пр. / Гостиный двор",
+      "pickup_window": [
+        "2026-05-11T11:00",
+        "2026-05-11T11:45"
+      ],
+      "delivery_window": [
+        "2026-05-11T11:36",
+        "2026-05-11T12:06"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 50,
+      "volume_m3": 0.23,
+      "price_rub": 5500.0
+    },
+    {
+      "id": "SPB-20260511-0012",
+      "pickup": "YANINO",
+      "delivery": "PULKOVO",
+      "pickup_name": "Хаб «Янино»",
+      "delivery_name": "Терминал «Пулково-Карго»",
+      "pickup_window": [
+        "2026-05-11T11:10",
+        "2026-05-11T12:10"
+      ],
+      "delivery_window": [
+        "2026-05-11T12:32",
+        "2026-05-11T13:17"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 800,
+      "volume_m3": 3.79,
+      "price_rub": 5000.0
+    },
+    {
+      "id": "SPB-20260511-0026",
+      "pickup": "SHUSHARY",
+      "delivery": "TEKHNOLOGICHESKY",
+      "pickup_name": "Хаб «Шушары»",
+      "delivery_name": "Технологический ин-т / Обводный",
+      "pickup_window": [
+        "2026-05-11T11:16",
+        "2026-05-11T12:01"
+      ],
+      "delivery_window": [
+        "2026-05-11T12:06",
+        "2026-05-11T13:06"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 800,
+      "volume_m3": 2.29,
+      "price_rub": 1700.0
+    },
+    {
+      "id": "SPB-20260511-0002",
+      "pickup": "LADOZHSKAYA",
+      "delivery": "LENINSKY",
+      "pickup_name": "Ладожская / Ржевка",
+      "delivery_name": "Ленинский проспект",
+      "pickup_window": [
+        "2026-05-11T11:20",
+        "2026-05-11T12:05"
+      ],
+      "delivery_window": [
+        "2026-05-11T12:23",
+        "2026-05-11T13:23"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 450,
+      "volume_m3": 2.26,
+      "price_rub": 2700.0
+    },
+    {
+      "id": "SPB-20260511-0003",
+      "pickup": "POLYUSTROVO",
+      "delivery": "KUDROVO",
+      "pickup_name": "Полюстрово / Пискарёвка",
+      "delivery_name": "Кудрово / МЕГА Дыбенко",
+      "pickup_window": [
+        "2026-05-11T11:38",
+        "2026-05-11T12:38"
+      ],
+      "delivery_window": [
+        "2026-05-11T12:21",
+        "2026-05-11T13:06"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 250,
+      "volume_m3": 1.51,
+      "price_rub": 2200.0
+    },
+    {
+      "id": "SPB-20260511-0032",
+      "pickup": "PULKOVO",
+      "delivery": "CHKALOVSKAYA",
+      "pickup_name": "Терминал «Пулково-Карго»",
+      "delivery_name": "Чкаловская / Крестовский",
+      "pickup_window": [
+        "2026-05-11T11:49",
+        "2026-05-11T12:34"
+      ],
+      "delivery_window": [
+        "2026-05-11T13:06",
+        "2026-05-11T13:36"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 2200,
+      "volume_m3": 10.38,
+      "price_rub": 3900.0
+    },
+    {
+      "id": "SPB-20260511-0041",
+      "pickup": "SHUSHARY",
+      "delivery": "KRASNOSELSKY",
+      "pickup_name": "Хаб «Шушары»",
+      "delivery_name": "Юго-Запад / пр. Ветеранов",
+      "pickup_window": [
+        "2026-05-11T12:10",
+        "2026-05-11T13:10"
+      ],
+      "delivery_window": [
+        "2026-05-11T12:44",
+        "2026-05-11T13:44"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 1300,
+      "volume_m3": 4.01,
+      "price_rub": 2600.0
+    },
+    {
+      "id": "SPB-20260511-0010",
+      "pickup": "BUKHARESTSKAYA",
+      "delivery": "PL_ANEVSKOGO",
+      "pickup_name": "Бухарестская / Волковская",
+      "delivery_name": "пл. Александра Невского",
+      "pickup_window": [
+        "2026-05-11T12:33",
+        "2026-05-11T13:18"
+      ],
+      "delivery_window": [
+        "2026-05-11T13:12",
+        "2026-05-11T14:42"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 800,
+      "volume_m3": 4.62,
+      "price_rub": 2800.0
+    },
+    {
+      "id": "SPB-20260511-0001",
+      "pickup": "MURINO",
+      "delivery": "PRIMORSKAYA_VO",
+      "pickup_name": "Мурино / Девяткино",
+      "delivery_name": "Приморская / Морской фасад",
+      "pickup_window": [
+        "2026-05-11T12:36",
+        "2026-05-11T14:06"
+      ],
+      "delivery_window": [
+        "2026-05-11T13:41",
+        "2026-05-11T14:26"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 2200,
+      "volume_m3": 13.58,
+      "price_rub": 3300.0
+    },
+    {
+      "id": "SPB-20260511-0023",
+      "pickup": "RYBATSKOE",
+      "delivery": "BOLSHEVIKOV",
+      "pickup_name": "Рыбацкое / Обухово",
+      "delivery_name": "пр. Большевиков / Дыбенко",
+      "pickup_window": [
+        "2026-05-11T12:46",
+        "2026-05-11T13:31"
+      ],
+      "delivery_window": [
+        "2026-05-11T13:29",
+        "2026-05-11T13:59"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 120,
+      "volume_m3": 0.36,
+      "price_rub": 2100.0
+    },
+    {
+      "id": "SPB-20260511-0022",
+      "pickup": "PARNAS",
+      "delivery": "NARVSKAYA",
+      "pickup_name": "Хаб «Парнас»",
+      "delivery_name": "Нарвская / Балтийская",
+      "pickup_window": [
+        "2026-05-11T13:03",
+        "2026-05-11T13:48"
+      ],
+      "delivery_window": [
+        "2026-05-11T14:09",
+        "2026-05-11T15:39"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 2200,
+      "volume_m3": 12.09,
+      "price_rub": 5400.0
+    },
+    {
+      "id": "SPB-20260511-0048",
+      "pickup": "CHERNAYA_RECHKA",
+      "delivery": "BOLSHEVIKOV",
+      "pickup_name": "Чёрная речка / Старая Деревня",
+      "delivery_name": "пр. Большевиков / Дыбенко",
+      "pickup_window": [
+        "2026-05-11T13:09",
+        "2026-05-11T14:09"
+      ],
+      "delivery_window": [
+        "2026-05-11T14:11",
+        "2026-05-11T15:11"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 800,
+      "volume_m3": 2.65,
+      "price_rub": 6200.0
+    },
+    {
+      "id": "SPB-20260511-0054",
+      "pickup": "YANINO",
+      "delivery": "LENINSKY",
+      "pickup_name": "Хаб «Янино»",
+      "delivery_name": "Ленинский проспект",
+      "pickup_window": [
+        "2026-05-11T13:25",
+        "2026-05-11T14:55"
+      ],
+      "delivery_window": [
+        "2026-05-11T14:31",
+        "2026-05-11T15:01"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 120,
+      "volume_m3": 0.54,
+      "price_rub": 6300.0
+    },
+    {
+      "id": "SPB-20260511-0059",
+      "pickup": "SENNAYA",
+      "delivery": "MOSKOVSKAYA",
+      "pickup_name": "Сенная площадь",
+      "delivery_name": "Московская / пл. Победы",
+      "pickup_window": [
+        "2026-05-11T13:30",
+        "2026-05-11T15:00"
+      ],
+      "delivery_window": [
+        "2026-05-11T14:08",
+        "2026-05-11T14:53"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 3200,
+      "volume_m3": 9.55,
+      "price_rub": 3400.0
+    },
+    {
+      "id": "SPB-20260511-0013",
+      "pickup": "PULKOVO",
+      "delivery": "ELIZAROVSKAYA",
+      "pickup_name": "Терминал «Пулково-Карго»",
+      "delivery_name": "Елизаровская / Ломоносовская",
+      "pickup_window": [
+        "2026-05-11T13:36",
+        "2026-05-11T14:36"
+      ],
+      "delivery_window": [
+        "2026-05-11T14:41",
+        "2026-05-11T15:11"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 800,
+      "volume_m3": 2.48,
+      "price_rub": 6200.0
+    },
+    {
+      "id": "SPB-20260511-0015",
+      "pickup": "PARNAS",
+      "delivery": "TEKHNOLOGICHESKY",
+      "pickup_name": "Хаб «Парнас»",
+      "delivery_name": "Технологический ин-т / Обводный",
+      "pickup_window": [
+        "2026-05-11T13:42",
+        "2026-05-11T15:12"
+      ],
+      "delivery_window": [
+        "2026-05-11T14:41",
+        "2026-05-11T15:41"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 120,
+      "volume_m3": 0.45,
+      "price_rub": 5800.0
+    },
+    {
+      "id": "SPB-20260511-0042",
+      "pickup": "POLYUSTROVO",
+      "delivery": "MOSKOVSKAYA",
+      "pickup_name": "Полюстрово / Пискарёвка",
+      "delivery_name": "Московская / пл. Победы",
+      "pickup_window": [
+        "2026-05-11T13:42",
+        "2026-05-11T15:12"
+      ],
+      "delivery_window": [
+        "2026-05-11T14:37",
+        "2026-05-11T15:22"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 800,
+      "volume_m3": 2.61,
+      "price_rub": 6500.0
+    },
+    {
+      "id": "SPB-20260511-0020",
+      "pickup": "PREDPORTOVAYA",
+      "delivery": "VOSSTANIYA",
+      "pickup_name": "Депо «Предпортовая»",
+      "delivery_name": "пл. Восстания / Московский вокзал",
+      "pickup_window": [
+        "2026-05-11T13:50",
+        "2026-05-11T15:20"
+      ],
+      "delivery_window": [
+        "2026-05-11T14:36",
+        "2026-05-11T15:21"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 800,
+      "volume_m3": 3.9,
+      "price_rub": 6100.0
+    },
+    {
+      "id": "SPB-20260511-0004",
+      "pickup": "CHERNYSHEVSKAYA",
+      "delivery": "BOLSHEVIKOV",
+      "pickup_name": "Чернышевская / Таврический",
+      "delivery_name": "пр. Большевиков / Дыбенко",
+      "pickup_window": [
+        "2026-05-11T13:58",
+        "2026-05-11T14:43"
+      ],
+      "delivery_window": [
+        "2026-05-11T14:41",
+        "2026-05-11T16:11"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 1300,
+      "volume_m3": 6.25,
+      "price_rub": 1500.0
+    },
+    {
+      "id": "SPB-20260511-0053",
+      "pickup": "PREDPORTOVAYA",
+      "delivery": "NEVSKY",
+      "pickup_name": "Депо «Предпортовая»",
+      "delivery_name": "Невский пр. / Гостиный двор",
+      "pickup_window": [
+        "2026-05-11T14:33",
+        "2026-05-11T15:18"
+      ],
+      "delivery_window": [
+        "2026-05-11T15:36",
+        "2026-05-11T16:21"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 2200,
+      "volume_m3": 11.58,
+      "price_rub": 4800.0
+    },
+    {
+      "id": "SPB-20260511-0027",
+      "pickup": "YANINO",
+      "delivery": "BEGOVAYA",
+      "pickup_name": "Хаб «Янино»",
+      "delivery_name": "Беговая / Лахта",
+      "pickup_window": [
+        "2026-05-11T14:55",
+        "2026-05-11T15:55"
+      ],
+      "delivery_window": [
+        "2026-05-11T16:10",
+        "2026-05-11T17:10"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 800,
+      "volume_m3": 2.3,
+      "price_rub": 6900.0
+    },
+    {
+      "id": "SPB-20260511-0034",
+      "pickup": "POLYUSTROVO",
+      "delivery": "BOLSHEVIKOV",
+      "pickup_name": "Полюстрово / Пискарёвка",
+      "delivery_name": "пр. Большевиков / Дыбенко",
+      "pickup_window": [
+        "2026-05-11T14:56",
+        "2026-05-11T15:56"
+      ],
+      "delivery_window": [
+        "2026-05-11T15:41",
+        "2026-05-11T16:11"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 120,
+      "volume_m3": 0.37,
+      "price_rub": 1500.0
+    },
+    {
+      "id": "SPB-20260511-0007",
+      "pickup": "RYBATSKOE",
+      "delivery": "MURINO",
+      "pickup_name": "Рыбацкое / Обухово",
+      "delivery_name": "Мурино / Девяткино",
+      "pickup_window": [
+        "2026-05-11T15:22",
+        "2026-05-11T16:07"
+      ],
+      "delivery_window": [
+        "2026-05-11T16:38",
+        "2026-05-11T17:38"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 20,
+      "volume_m3": 0.12,
+      "price_rub": 4900.0
+    },
+    {
+      "id": "SPB-20260511-0018",
+      "pickup": "LADOZHSKAYA",
+      "delivery": "CHERNYSHEVSKAYA",
+      "pickup_name": "Ладожская / Ржевка",
+      "delivery_name": "Чернышевская / Таврический",
+      "pickup_window": [
+        "2026-05-11T15:23",
+        "2026-05-11T16:53"
+      ],
+      "delivery_window": [
+        "2026-05-11T15:48",
+        "2026-05-11T16:18"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 120,
+      "volume_m3": 0.44,
+      "price_rub": 5900.0
+    },
+    {
+      "id": "SPB-20260511-0005",
+      "pickup": "KUDROVO",
+      "delivery": "SHUSHARY",
+      "pickup_name": "Кудрово / МЕГА Дыбенко",
+      "delivery_name": "Хаб «Шушары»",
+      "pickup_window": [
+        "2026-05-11T15:26",
+        "2026-05-11T16:11"
+      ],
+      "delivery_window": [
+        "2026-05-11T16:16",
+        "2026-05-11T17:01"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 800,
+      "volume_m3": 2.42,
+      "price_rub": 1700.0
+    },
+    {
+      "id": "SPB-20260511-0031",
+      "pickup": "GRAZHDANSKY",
+      "delivery": "PULKOVO",
+      "pickup_name": "Гражданский пр. / Академическая",
+      "delivery_name": "Терминал «Пулково-Карго»",
+      "pickup_window": [
+        "2026-05-11T15:33",
+        "2026-05-11T17:03"
+      ],
+      "delivery_window": [
+        "2026-05-11T16:43",
+        "2026-05-11T18:13"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 20,
+      "volume_m3": 0.1,
+      "price_rub": 3300.0
+    },
+    {
+      "id": "SPB-20260511-0052",
+      "pickup": "VASILEOSTROVSKAYA",
+      "delivery": "KUDROVO",
+      "pickup_name": "Васильевский остров (центр)",
+      "delivery_name": "Кудрово / МЕГА Дыбенко",
+      "pickup_window": [
+        "2026-05-11T15:33",
+        "2026-05-11T16:33"
+      ],
+      "delivery_window": [
+        "2026-05-11T16:31",
+        "2026-05-11T18:01"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 50,
+      "volume_m3": 0.17,
+      "price_rub": 6400.0
+    },
+    {
+      "id": "SPB-20260511-0039",
+      "pickup": "POLYUSTROVO",
+      "delivery": "PROLETARSKAYA",
+      "pickup_name": "Полюстрово / Пискарёвка",
+      "delivery_name": "Пролетарская / Обуховская",
+      "pickup_window": [
+        "2026-05-11T15:34",
+        "2026-05-11T16:34"
+      ],
+      "delivery_window": [
+        "2026-05-11T16:24",
+        "2026-05-11T17:54"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 250,
+      "volume_m3": 0.84,
+      "price_rub": 6500.0
+    },
+    {
+      "id": "SPB-20260511-0008",
+      "pickup": "PETRODVORETS",
+      "delivery": "BEGOVAYA",
+      "pickup_name": "Стрельна / Петергофское ш.",
+      "delivery_name": "Беговая / Лахта",
+      "pickup_window": [
+        "2026-05-11T15:39",
+        "2026-05-11T17:09"
+      ],
+      "delivery_window": [
+        "2026-05-11T16:54",
+        "2026-05-11T17:39"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 2200,
+      "volume_m3": 7.03,
+      "price_rub": 6200.0
+    },
+    {
+      "id": "SPB-20260511-0045",
+      "pickup": "LADOZHSKAYA",
+      "delivery": "PRIMORSKAYA_VO",
+      "pickup_name": "Ладожская / Ржевка",
+      "delivery_name": "Приморская / Морской фасад",
+      "pickup_window": [
+        "2026-05-11T15:45",
+        "2026-05-11T16:45"
+      ],
+      "delivery_window": [
+        "2026-05-11T16:51",
+        "2026-05-11T17:21"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 20,
+      "volume_m3": 0.1,
+      "price_rub": 6600.0
+    },
+    {
+      "id": "SPB-20260511-0009",
+      "pickup": "PULKOVO",
+      "delivery": "KRASNOSELSKY",
+      "pickup_name": "Терминал «Пулково-Карго»",
+      "delivery_name": "Юго-Запад / пр. Ветеранов",
+      "pickup_window": [
+        "2026-05-11T15:50",
+        "2026-05-11T16:50"
+      ],
+      "delivery_window": [
+        "2026-05-11T16:15",
+        "2026-05-11T16:45"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 120,
+      "volume_m3": 0.52,
+      "price_rub": 5000.0
+    },
+    {
+      "id": "SPB-20260511-0044",
+      "pickup": "PULKOVO",
+      "delivery": "NEVSKY",
+      "pickup_name": "Терминал «Пулково-Карго»",
+      "delivery_name": "Невский пр. / Гостиный двор",
+      "pickup_window": [
+        "2026-05-11T15:55",
+        "2026-05-11T16:55"
+      ],
+      "delivery_window": [
+        "2026-05-11T17:02",
+        "2026-05-11T17:47"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 800,
+      "volume_m3": 4.12,
+      "price_rub": 3400.0
+    },
+    {
+      "id": "SPB-20260511-0019",
+      "pickup": "SHUSHARY",
+      "delivery": "BEGOVAYA",
+      "pickup_name": "Хаб «Шушары»",
+      "delivery_name": "Беговая / Лахта",
+      "pickup_window": [
+        "2026-05-11T16:01",
+        "2026-05-11T17:31"
+      ],
+      "delivery_window": [
+        "2026-05-11T17:04",
+        "2026-05-11T17:49"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 2200,
+      "volume_m3": 9.32,
+      "price_rub": 4500.0
+    },
+    {
+      "id": "SPB-20260511-0043",
+      "pickup": "PREDPORTOVAYA",
+      "delivery": "KOLPINO",
+      "pickup_name": "Депо «Предпортовая»",
+      "delivery_name": "Колпино (промзона)",
+      "pickup_window": [
+        "2026-05-11T16:01",
+        "2026-05-11T17:31"
+      ],
+      "delivery_window": [
+        "2026-05-11T17:02",
+        "2026-05-11T17:47"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 20,
+      "volume_m3": 0.1,
+      "price_rub": 6500.0
+    },
+    {
+      "id": "SPB-20260511-0038",
+      "pickup": "BUKHARESTSKAYA",
+      "delivery": "RYBATSKOE",
+      "pickup_name": "Бухарестская / Волковская",
+      "delivery_name": "Рыбацкое / Обухово",
+      "pickup_window": [
+        "2026-05-11T16:20",
+        "2026-05-11T17:05"
+      ],
+      "delivery_window": [
+        "2026-05-11T17:11",
+        "2026-05-11T17:56"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 1300,
+      "volume_m3": 6.13,
+      "price_rub": 6400.0
+    },
+    {
+      "id": "SPB-20260511-0028",
+      "pickup": "AVTOVO",
+      "delivery": "KOLPINO",
+      "pickup_name": "Автово / Морской порт",
+      "delivery_name": "Колпино (промзона)",
+      "pickup_window": [
+        "2026-05-11T16:50",
+        "2026-05-11T17:35"
+      ],
+      "delivery_window": [
+        "2026-05-11T18:13",
+        "2026-05-11T18:43"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 20,
+      "volume_m3": 0.1,
+      "price_rub": 3700.0
+    },
+    {
+      "id": "SPB-20260511-0017",
+      "pickup": "LADOZHSKAYA",
+      "delivery": "MOSKOVSKAYA",
+      "pickup_name": "Ладожская / Ржевка",
+      "delivery_name": "Московская / пл. Победы",
+      "pickup_window": [
+        "2026-05-11T17:17",
+        "2026-05-11T18:02"
+      ],
+      "delivery_window": [
+        "2026-05-11T18:31",
+        "2026-05-11T20:01"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 450,
+      "volume_m3": 1.55,
+      "price_rub": 5400.0
+    },
+    {
+      "id": "SPB-20260511-0030",
+      "pickup": "YANINO",
+      "delivery": "PL_ANEVSKOGO",
+      "pickup_name": "Хаб «Янино»",
+      "delivery_name": "пл. Александра Невского",
+      "pickup_window": [
+        "2026-05-11T17:19",
+        "2026-05-11T18:04"
+      ],
+      "delivery_window": [
+        "2026-05-11T18:27",
+        "2026-05-11T19:57"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 1300,
+      "volume_m3": 7.03,
+      "price_rub": 3400.0
+    },
+    {
+      "id": "SPB-20260512-0018",
+      "pickup": "LADOZHSKAYA",
+      "delivery": "UDELNAYA",
+      "pickup_name": "Ладожская / Ржевка",
+      "delivery_name": "Удельная / Пионерская",
+      "pickup_window": [
+        "2026-05-12T07:28",
+        "2026-05-12T08:58"
+      ],
+      "delivery_window": [
+        "2026-05-12T08:17",
+        "2026-05-12T09:02"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 50,
+      "volume_m3": 0.19,
+      "price_rub": 3700.0
+    },
+    {
+      "id": "SPB-20260512-0026",
+      "pickup": "POLYUSTROVO",
+      "delivery": "ELIZAROVSKAYA",
+      "pickup_name": "Полюстрово / Пискарёвка",
+      "delivery_name": "Елизаровская / Ломоносовская",
+      "pickup_window": [
+        "2026-05-12T07:31",
+        "2026-05-12T08:16"
+      ],
+      "delivery_window": [
+        "2026-05-12T08:20",
+        "2026-05-12T09:05"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 1300,
+      "volume_m3": 5.75,
+      "price_rub": 7000.0
+    },
+    {
+      "id": "SPB-20260512-0032",
+      "pickup": "PARNAS",
+      "delivery": "CHKALOVSKAYA",
+      "pickup_name": "Хаб «Парнас»",
+      "delivery_name": "Чкаловская / Крестовский",
+      "pickup_window": [
+        "2026-05-12T07:33",
+        "2026-05-12T09:03"
+      ],
+      "delivery_window": [
+        "2026-05-12T08:33",
+        "2026-05-12T09:03"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 3200,
+      "volume_m3": 13.45,
+      "price_rub": 5000.0
+    },
+    {
+      "id": "SPB-20260512-0014",
+      "pickup": "LADOZHSKAYA",
+      "delivery": "CHKALOVSKAYA",
+      "pickup_name": "Ладожская / Ржевка",
+      "delivery_name": "Чкаловская / Крестовский",
+      "pickup_window": [
+        "2026-05-12T07:40",
+        "2026-05-12T08:25"
+      ],
+      "delivery_window": [
+        "2026-05-12T08:32",
+        "2026-05-12T09:17"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 120,
+      "volume_m3": 0.5,
+      "price_rub": 3700.0
+    },
+    {
+      "id": "SPB-20260512-0048",
+      "pickup": "PARNAS",
+      "delivery": "LESNAYA",
+      "pickup_name": "Хаб «Парнас»",
+      "delivery_name": "Лесная / Выборгская",
+      "pickup_window": [
+        "2026-05-12T08:07",
+        "2026-05-12T09:37"
+      ],
+      "delivery_window": [
+        "2026-05-12T09:04",
+        "2026-05-12T09:34"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 800,
+      "volume_m3": 2.42,
+      "price_rub": 1800.0
+    },
+    {
+      "id": "SPB-20260512-0020",
+      "pickup": "BUKHARESTSKAYA",
+      "delivery": "UDELNAYA",
+      "pickup_name": "Бухарестская / Волковская",
+      "delivery_name": "Удельная / Пионерская",
+      "pickup_window": [
+        "2026-05-12T08:13",
+        "2026-05-12T08:58"
+      ],
+      "delivery_window": [
+        "2026-05-12T09:42",
+        "2026-05-12T11:12"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 250,
+      "volume_m3": 1.4,
+      "price_rub": 4000.0
+    },
+    {
+      "id": "SPB-20260512-0046",
+      "pickup": "PREDPORTOVAYA",
+      "delivery": "PETRODVORETS",
+      "pickup_name": "Депо «Предпортовая»",
+      "delivery_name": "Стрельна / Петергофское ш.",
+      "pickup_window": [
+        "2026-05-12T08:27",
+        "2026-05-12T09:27"
+      ],
+      "delivery_window": [
+        "2026-05-12T09:07",
+        "2026-05-12T10:37"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 120,
+      "volume_m3": 0.46,
+      "price_rub": 2800.0
+    },
+    {
+      "id": "SPB-20260512-0002",
+      "pickup": "PARNAS",
+      "delivery": "CHERNYSHEVSKAYA",
+      "pickup_name": "Хаб «Парнас»",
+      "delivery_name": "Чернышевская / Таврический",
+      "pickup_window": [
+        "2026-05-12T08:45",
+        "2026-05-12T09:30"
+      ],
+      "delivery_window": [
+        "2026-05-12T09:58",
+        "2026-05-12T10:58"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 3200,
+      "volume_m3": 9.61,
+      "price_rub": 1800.0
+    },
+    {
+      "id": "SPB-20260512-0034",
+      "pickup": "BOLSHEVIKOV",
+      "delivery": "PL_ANEVSKOGO",
+      "pickup_name": "пр. Большевиков / Дыбенко",
+      "delivery_name": "пл. Александра Невского",
+      "pickup_window": [
+        "2026-05-12T09:04",
+        "2026-05-12T09:49"
+      ],
+      "delivery_window": [
+        "2026-05-12T09:49",
+        "2026-05-12T10:19"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 120,
+      "volume_m3": 0.73,
+      "price_rub": 2500.0
+    },
+    {
+      "id": "SPB-20260512-0060",
+      "pickup": "PARNAS",
+      "delivery": "VASILEOSTROVSKAYA",
+      "pickup_name": "Хаб «Парнас»",
+      "delivery_name": "Васильевский остров (центр)",
+      "pickup_window": [
+        "2026-05-12T09:05",
+        "2026-05-12T10:35"
+      ],
+      "delivery_window": [
+        "2026-05-12T10:11",
+        "2026-05-12T11:41"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 2200,
+      "volume_m3": 10.14,
+      "price_rub": 3900.0
+    },
+    {
+      "id": "SPB-20260512-0010",
+      "pickup": "CHERNAYA_RECHKA",
+      "delivery": "PROSVESHCHENIYA",
+      "pickup_name": "Чёрная речка / Старая Деревня",
+      "delivery_name": "пр. Просвещения / Озерки",
+      "pickup_window": [
+        "2026-05-12T09:10",
+        "2026-05-12T10:40"
+      ],
+      "delivery_window": [
+        "2026-05-12T09:55",
+        "2026-05-12T10:55"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 3200,
+      "volume_m3": 13.91,
+      "price_rub": 4600.0
+    },
+    {
+      "id": "SPB-20260512-0015",
+      "pickup": "KUDROVO",
+      "delivery": "KOMENDANTSKY",
+      "pickup_name": "Кудрово / МЕГА Дыбенко",
+      "delivery_name": "Комендантский проспект",
+      "pickup_window": [
+        "2026-05-12T09:11",
+        "2026-05-12T10:11"
+      ],
+      "delivery_window": [
+        "2026-05-12T10:23",
+        "2026-05-12T11:08"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 120,
+      "volume_m3": 0.48,
+      "price_rub": 5000.0
+    },
+    {
+      "id": "SPB-20260512-0004",
+      "pickup": "PL_ANEVSKOGO",
+      "delivery": "KUDROVO",
+      "pickup_name": "пл. Александра Невского",
+      "delivery_name": "Кудрово / МЕГА Дыбенко",
+      "pickup_window": [
+        "2026-05-12T09:12",
+        "2026-05-12T10:42"
+      ],
+      "delivery_window": [
+        "2026-05-12T10:07",
+        "2026-05-12T10:52"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 120,
+      "volume_m3": 0.68,
+      "price_rub": 5100.0
+    },
+    {
+      "id": "SPB-20260512-0021",
+      "pickup": "PULKOVO",
+      "delivery": "VOSSTANIYA",
+      "pickup_name": "Терминал «Пулково-Карго»",
+      "delivery_name": "пл. Восстания / Московский вокзал",
+      "pickup_window": [
+        "2026-05-12T09:13",
+        "2026-05-12T09:58"
+      ],
+      "delivery_window": [
+        "2026-05-12T10:31",
+        "2026-05-12T11:01"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 120,
+      "volume_m3": 0.39,
+      "price_rub": 3700.0
+    },
+    {
+      "id": "SPB-20260512-0039",
+      "pickup": "KUDROVO",
+      "delivery": "LESNAYA",
+      "pickup_name": "Кудрово / МЕГА Дыбенко",
+      "delivery_name": "Лесная / Выборгская",
+      "pickup_window": [
+        "2026-05-12T09:44",
+        "2026-05-12T11:14"
+      ],
+      "delivery_window": [
+        "2026-05-12T10:35",
+        "2026-05-12T11:35"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 1300,
+      "volume_m3": 4.26,
+      "price_rub": 2100.0
+    },
+    {
+      "id": "SPB-20260512-0003",
+      "pickup": "KUDROVO",
+      "delivery": "CHERNAYA_RECHKA",
+      "pickup_name": "Кудрово / МЕГА Дыбенко",
+      "delivery_name": "Чёрная речка / Старая Деревня",
+      "pickup_window": [
+        "2026-05-12T09:53",
+        "2026-05-12T10:38"
+      ],
+      "delivery_window": [
+        "2026-05-12T10:49",
+        "2026-05-12T11:19"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 20,
+      "volume_m3": 0.1,
+      "price_rub": 1600.0
+    },
+    {
+      "id": "SPB-20260512-0028",
+      "pickup": "PARNAS",
+      "delivery": "PL_ANEVSKOGO",
+      "pickup_name": "Хаб «Парнас»",
+      "delivery_name": "пл. Александра Невского",
+      "pickup_window": [
+        "2026-05-12T09:54",
+        "2026-05-12T10:39"
+      ],
+      "delivery_window": [
+        "2026-05-12T10:56",
+        "2026-05-12T11:56"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 50,
+      "volume_m3": 0.15,
+      "price_rub": 3800.0
+    },
+    {
+      "id": "SPB-20260512-0025",
+      "pickup": "KUDROVO",
+      "delivery": "PROLETARSKAYA",
+      "pickup_name": "Кудрово / МЕГА Дыбенко",
+      "delivery_name": "Пролетарская / Обуховская",
+      "pickup_window": [
+        "2026-05-12T09:57",
+        "2026-05-12T10:42"
+      ],
+      "delivery_window": [
+        "2026-05-12T10:31",
+        "2026-05-12T11:16"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 250,
+      "volume_m3": 1.61,
+      "price_rub": 3800.0
+    },
+    {
+      "id": "SPB-20260512-0045",
+      "pickup": "MURINO",
+      "delivery": "PROSVESHCHENIYA",
+      "pickup_name": "Мурино / Девяткино",
+      "delivery_name": "пр. Просвещения / Озерки",
+      "pickup_window": [
+        "2026-05-12T09:58",
+        "2026-05-12T11:28"
+      ],
+      "delivery_window": [
+        "2026-05-12T10:41",
+        "2026-05-12T11:26"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 1300,
+      "volume_m3": 5.06,
+      "price_rub": 7000.0
+    },
+    {
+      "id": "SPB-20260512-0050",
+      "pickup": "FINLYANDSKY",
+      "delivery": "PROLETARSKAYA",
+      "pickup_name": "пл. Ленина / Финляндский",
+      "delivery_name": "Пролетарская / Обуховская",
+      "pickup_window": [
+        "2026-05-12T10:00",
+        "2026-05-12T11:00"
+      ],
+      "delivery_window": [
+        "2026-05-12T11:01",
+        "2026-05-12T11:46"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 1300,
+      "volume_m3": 5.1,
+      "price_rub": 3900.0
+    },
+    {
+      "id": "SPB-20260512-0059",
+      "pickup": "RYBATSKOE",
+      "delivery": "KOLPINO",
+      "pickup_name": "Рыбацкое / Обухово",
+      "delivery_name": "Колпино (промзона)",
+      "pickup_window": [
+        "2026-05-12T10:00",
+        "2026-05-12T11:00"
+      ],
+      "delivery_window": [
+        "2026-05-12T10:39",
+        "2026-05-12T11:39"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 800,
+      "volume_m3": 2.31,
+      "price_rub": 2500.0
+    },
+    {
+      "id": "SPB-20260512-0047",
+      "pickup": "BUKHARESTSKAYA",
+      "delivery": "CHERNAYA_RECHKA",
+      "pickup_name": "Бухарестская / Волковская",
+      "delivery_name": "Чёрная речка / Старая Деревня",
+      "pickup_window": [
+        "2026-05-12T10:01",
+        "2026-05-12T10:46"
+      ],
+      "delivery_window": [
+        "2026-05-12T11:01",
+        "2026-05-12T11:31"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 50,
+      "volume_m3": 0.3,
+      "price_rub": 6900.0
+    },
+    {
+      "id": "SPB-20260512-0053",
+      "pickup": "RYBATSKOE",
+      "delivery": "SENNAYA",
+      "pickup_name": "Рыбацкое / Обухово",
+      "delivery_name": "Сенная площадь",
+      "pickup_window": [
+        "2026-05-12T10:20",
+        "2026-05-12T11:05"
+      ],
+      "delivery_window": [
+        "2026-05-12T11:18",
+        "2026-05-12T12:48"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 450,
+      "volume_m3": 1.7,
+      "price_rub": 4500.0
+    },
+    {
+      "id": "SPB-20260512-0049",
+      "pickup": "AVTOVO",
+      "delivery": "VASILEOSTROVSKAYA",
+      "pickup_name": "Автово / Морской порт",
+      "delivery_name": "Васильевский остров (центр)",
+      "pickup_window": [
+        "2026-05-12T10:27",
+        "2026-05-12T11:57"
+      ],
+      "delivery_window": [
+        "2026-05-12T11:21",
+        "2026-05-12T11:51"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 120,
+      "volume_m3": 0.54,
+      "price_rub": 2600.0
+    },
+    {
+      "id": "SPB-20260512-0054",
+      "pickup": "BUKHARESTSKAYA",
+      "delivery": "KUDROVO",
+      "pickup_name": "Бухарестская / Волковская",
+      "delivery_name": "Кудрово / МЕГА Дыбенко",
+      "pickup_window": [
+        "2026-05-12T10:33",
+        "2026-05-12T11:33"
+      ],
+      "delivery_window": [
+        "2026-05-12T11:15",
+        "2026-05-12T12:45"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 800,
+      "volume_m3": 3.14,
+      "price_rub": 2000.0
+    },
+    {
+      "id": "SPB-20260512-0011",
+      "pickup": "KRASNOSELSKY",
+      "delivery": "KOMENDANTSKY",
+      "pickup_name": "Юго-Запад / пр. Ветеранов",
+      "delivery_name": "Комендантский проспект",
+      "pickup_window": [
+        "2026-05-12T10:40",
+        "2026-05-12T12:10"
+      ],
+      "delivery_window": [
+        "2026-05-12T12:03",
+        "2026-05-12T12:33"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 3200,
+      "volume_m3": 11.47,
+      "price_rub": 5000.0
+    },
+    {
+      "id": "SPB-20260512-0051",
+      "pickup": "AVTOVO",
+      "delivery": "PULKOVO",
+      "pickup_name": "Автово / Морской порт",
+      "delivery_name": "Терминал «Пулково-Карго»",
+      "pickup_window": [
+        "2026-05-12T10:41",
+        "2026-05-12T11:26"
+      ],
+      "delivery_window": [
+        "2026-05-12T11:18",
+        "2026-05-12T12:18"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 250,
+      "volume_m3": 1.23,
+      "price_rub": 2700.0
+    },
+    {
+      "id": "SPB-20260512-0022",
+      "pickup": "YANINO",
+      "delivery": "AVTOVO",
+      "pickup_name": "Хаб «Янино»",
+      "delivery_name": "Автово / Морской порт",
+      "pickup_window": [
+        "2026-05-12T10:44",
+        "2026-05-12T12:14"
+      ],
+      "delivery_window": [
+        "2026-05-12T12:01",
+        "2026-05-12T12:31"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 1300,
+      "volume_m3": 6.1,
+      "price_rub": 5400.0
+    },
+    {
+      "id": "SPB-20260512-0001",
+      "pickup": "PULKOVO",
+      "delivery": "RYBATSKOE",
+      "pickup_name": "Терминал «Пулково-Карго»",
+      "delivery_name": "Рыбацкое / Обухово",
+      "pickup_window": [
+        "2026-05-12T10:47",
+        "2026-05-12T11:32"
+      ],
+      "delivery_window": [
+        "2026-05-12T11:45",
+        "2026-05-12T13:15"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 120,
+      "volume_m3": 0.39,
+      "price_rub": 6900.0
+    },
+    {
+      "id": "SPB-20260512-0008",
+      "pickup": "BUKHARESTSKAYA",
+      "delivery": "GORKOVSKAYA",
+      "pickup_name": "Бухарестская / Волковская",
+      "delivery_name": "Петроградская / Горьковская",
+      "pickup_window": [
+        "2026-05-12T10:59",
+        "2026-05-12T11:44"
+      ],
+      "delivery_window": [
+        "2026-05-12T11:48",
+        "2026-05-12T13:18"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 20,
+      "volume_m3": 0.1,
+      "price_rub": 4500.0
+    },
+    {
+      "id": "SPB-20260512-0017",
+      "pickup": "PULKOVO",
+      "delivery": "BEGOVAYA",
+      "pickup_name": "Терминал «Пулково-Карго»",
+      "delivery_name": "Беговая / Лахта",
+      "pickup_window": [
+        "2026-05-12T11:17",
+        "2026-05-12T12:17"
+      ],
+      "delivery_window": [
+        "2026-05-12T12:09",
+        "2026-05-12T13:39"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 1300,
+      "volume_m3": 5.42,
+      "price_rub": 6900.0
+    },
+    {
+      "id": "SPB-20260512-0057",
+      "pickup": "PREDPORTOVAYA",
+      "delivery": "LADOZHSKAYA",
+      "pickup_name": "Депо «Предпортовая»",
+      "delivery_name": "Ладожская / Ржевка",
+      "pickup_window": [
+        "2026-05-12T11:23",
+        "2026-05-12T12:23"
+      ],
+      "delivery_window": [
+        "2026-05-12T12:32",
+        "2026-05-12T13:17"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 20,
+      "volume_m3": 0.1,
+      "price_rub": 6100.0
+    },
+    {
+      "id": "SPB-20260512-0044",
+      "pickup": "VOSSTANIYA",
+      "delivery": "PETRODVORETS",
+      "pickup_name": "пл. Восстания / Московский вокзал",
+      "delivery_name": "Стрельна / Петергофское ш.",
+      "pickup_window": [
+        "2026-05-12T11:31",
+        "2026-05-12T13:01"
+      ],
+      "delivery_window": [
+        "2026-05-12T12:38",
+        "2026-05-12T13:08"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 250,
+      "volume_m3": 0.74,
+      "price_rub": 6100.0
+    },
+    {
+      "id": "SPB-20260512-0033",
+      "pickup": "PULKOVO",
+      "delivery": "LESNAYA",
+      "pickup_name": "Терминал «Пулково-Карго»",
+      "delivery_name": "Лесная / Выборгская",
+      "pickup_window": [
+        "2026-05-12T11:44",
+        "2026-05-12T13:14"
+      ],
+      "delivery_window": [
+        "2026-05-12T13:02",
+        "2026-05-12T14:32"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 2200,
+      "volume_m3": 14.67,
+      "price_rub": 4600.0
+    },
+    {
+      "id": "SPB-20260512-0009",
+      "pickup": "KUDROVO",
+      "delivery": "AVTOVO",
+      "pickup_name": "Кудрово / МЕГА Дыбенко",
+      "delivery_name": "Автово / Морской порт",
+      "pickup_window": [
+        "2026-05-12T11:46",
+        "2026-05-12T12:46"
+      ],
+      "delivery_window": [
+        "2026-05-12T13:00",
+        "2026-05-12T13:45"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 20,
+      "volume_m3": 0.12,
+      "price_rub": 3700.0
+    },
+    {
+      "id": "SPB-20260512-0036",
+      "pickup": "PREDPORTOVAYA",
+      "delivery": "ELIZAROVSKAYA",
+      "pickup_name": "Депо «Предпортовая»",
+      "delivery_name": "Елизаровская / Ломоносовская",
+      "pickup_window": [
+        "2026-05-12T12:21",
+        "2026-05-12T13:06"
+      ],
+      "delivery_window": [
+        "2026-05-12T13:11",
+        "2026-05-12T13:41"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 50,
+      "volume_m3": 0.19,
+      "price_rub": 4600.0
+    },
+    {
+      "id": "SPB-20260512-0006",
+      "pickup": "KUPCHINO",
+      "delivery": "BOLSHEVIKOV",
+      "pickup_name": "Купчино",
+      "delivery_name": "пр. Большевиков / Дыбенко",
+      "pickup_window": [
+        "2026-05-12T12:35",
+        "2026-05-12T14:05"
+      ],
+      "delivery_window": [
+        "2026-05-12T13:34",
+        "2026-05-12T15:04"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 2200,
+      "volume_m3": 6.88,
+      "price_rub": 2200.0
+    },
+    {
+      "id": "SPB-20260512-0016",
+      "pickup": "PARNAS",
+      "delivery": "KUDROVO",
+      "pickup_name": "Хаб «Парнас»",
+      "delivery_name": "Кудрово / МЕГА Дыбенко",
+      "pickup_window": [
+        "2026-05-12T12:43",
+        "2026-05-12T13:43"
+      ],
+      "delivery_window": [
+        "2026-05-12T13:55",
+        "2026-05-12T15:25"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 120,
+      "volume_m3": 0.37,
+      "price_rub": 2800.0
+    },
+    {
+      "id": "SPB-20260512-0056",
+      "pickup": "POLYUSTROVO",
+      "delivery": "CHKALOVSKAYA",
+      "pickup_name": "Полюстрово / Пискарёвка",
+      "delivery_name": "Чкаловская / Крестовский",
+      "pickup_window": [
+        "2026-05-12T13:09",
+        "2026-05-12T14:39"
+      ],
+      "delivery_window": [
+        "2026-05-12T13:50",
+        "2026-05-12T14:35"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 3200,
+      "volume_m3": 13.68,
+      "price_rub": 6000.0
+    },
+    {
+      "id": "SPB-20260512-0031",
+      "pickup": "PREDPORTOVAYA",
+      "delivery": "UDELNAYA",
+      "pickup_name": "Депо «Предпортовая»",
+      "delivery_name": "Удельная / Пионерская",
+      "pickup_window": [
+        "2026-05-12T13:11",
+        "2026-05-12T14:41"
+      ],
+      "delivery_window": [
+        "2026-05-12T14:32",
+        "2026-05-12T16:02"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 3200,
+      "volume_m3": 17.49,
+      "price_rub": 5900.0
+    },
+    {
+      "id": "SPB-20260512-0055",
+      "pickup": "PARNAS",
+      "delivery": "KRASNOSELSKY",
+      "pickup_name": "Хаб «Парнас»",
+      "delivery_name": "Юго-Запад / пр. Ветеранов",
+      "pickup_window": [
+        "2026-05-12T13:39",
+        "2026-05-12T14:39"
+      ],
+      "delivery_window": [
+        "2026-05-12T14:44",
+        "2026-05-12T15:29"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 50,
+      "volume_m3": 0.14,
+      "price_rub": 2400.0
+    },
+    {
+      "id": "SPB-20260512-0013",
+      "pickup": "ELIZAROVSKAYA",
+      "delivery": "NEVSKY",
+      "pickup_name": "Елизаровская / Ломоносовская",
+      "delivery_name": "Невский пр. / Гостиный двор",
+      "pickup_window": [
+        "2026-05-12T13:40",
+        "2026-05-12T14:40"
+      ],
+      "delivery_window": [
+        "2026-05-12T14:17",
+        "2026-05-12T15:17"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 250,
+      "volume_m3": 1.4,
+      "price_rub": 3000.0
+    },
+    {
+      "id": "SPB-20260512-0052",
+      "pickup": "CHERNAYA_RECHKA",
+      "delivery": "PARNAS",
+      "pickup_name": "Чёрная речка / Старая Деревня",
+      "delivery_name": "Хаб «Парнас»",
+      "pickup_window": [
+        "2026-05-12T13:41",
+        "2026-05-12T14:41"
+      ],
+      "delivery_window": [
+        "2026-05-12T14:22",
+        "2026-05-12T14:52"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 20,
+      "volume_m3": 0.1,
+      "price_rub": 1700.0
+    },
+    {
+      "id": "SPB-20260512-0029",
+      "pickup": "BUKHARESTSKAYA",
+      "delivery": "NARVSKAYA",
+      "pickup_name": "Бухарестская / Волковская",
+      "delivery_name": "Нарвская / Балтийская",
+      "pickup_window": [
+        "2026-05-12T13:45",
+        "2026-05-12T14:30"
+      ],
+      "delivery_window": [
+        "2026-05-12T14:22",
+        "2026-05-12T14:52"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 120,
+      "volume_m3": 0.35,
+      "price_rub": 2600.0
+    },
+    {
+      "id": "SPB-20260512-0005",
+      "pickup": "PULKOVO",
+      "delivery": "LENINSKY",
+      "pickup_name": "Терминал «Пулково-Карго»",
+      "delivery_name": "Ленинский проспект",
+      "pickup_window": [
+        "2026-05-12T13:58",
+        "2026-05-12T14:58"
+      ],
+      "delivery_window": [
+        "2026-05-12T14:36",
+        "2026-05-12T15:36"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 20,
+      "volume_m3": 0.1,
+      "price_rub": 6100.0
+    },
+    {
+      "id": "SPB-20260512-0019",
+      "pickup": "BUKHARESTSKAYA",
+      "delivery": "MOSKOVSKAYA",
+      "pickup_name": "Бухарестская / Волковская",
+      "delivery_name": "Московская / пл. Победы",
+      "pickup_window": [
+        "2026-05-12T14:02",
+        "2026-05-12T14:47"
+      ],
+      "delivery_window": [
+        "2026-05-12T14:39",
+        "2026-05-12T15:09"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 1300,
+      "volume_m3": 5.0,
+      "price_rub": 1700.0
+    },
+    {
+      "id": "SPB-20260512-0023",
+      "pickup": "VOSSTANIYA",
+      "delivery": "PETRODVORETS",
+      "pickup_name": "пл. Восстания / Московский вокзал",
+      "delivery_name": "Стрельна / Петергофское ш.",
+      "pickup_window": [
+        "2026-05-12T14:08",
+        "2026-05-12T15:08"
+      ],
+      "delivery_window": [
+        "2026-05-12T15:17",
+        "2026-05-12T16:02"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 250,
+      "volume_m3": 0.87,
+      "price_rub": 2000.0
+    },
+    {
+      "id": "SPB-20260512-0058",
+      "pickup": "BUKHARESTSKAYA",
+      "delivery": "FINLYANDSKY",
+      "pickup_name": "Бухарестская / Волковская",
+      "delivery_name": "пл. Ленина / Финляндский",
+      "pickup_window": [
+        "2026-05-12T14:56",
+        "2026-05-12T15:56"
+      ],
+      "delivery_window": [
+        "2026-05-12T15:39",
+        "2026-05-12T16:24"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 1300,
+      "volume_m3": 5.1,
+      "price_rub": 5800.0
+    },
+    {
+      "id": "SPB-20260512-0043",
+      "pickup": "KUDROVO",
+      "delivery": "VOSSTANIYA",
+      "pickup_name": "Кудрово / МЕГА Дыбенко",
+      "delivery_name": "пл. Восстания / Московский вокзал",
+      "pickup_window": [
+        "2026-05-12T15:00",
+        "2026-05-12T15:45"
+      ],
+      "delivery_window": [
+        "2026-05-12T15:36",
+        "2026-05-12T16:06"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 250,
+      "volume_m3": 1.66,
+      "price_rub": 3400.0
+    },
+    {
+      "id": "SPB-20260512-0030",
+      "pickup": "LADOZHSKAYA",
+      "delivery": "GRAZHDANSKY",
+      "pickup_name": "Ладожская / Ржевка",
+      "delivery_name": "Гражданский пр. / Академическая",
+      "pickup_window": [
+        "2026-05-12T15:07",
+        "2026-05-12T16:37"
+      ],
+      "delivery_window": [
+        "2026-05-12T15:52",
+        "2026-05-12T16:52"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 2200,
+      "volume_m3": 11.89,
+      "price_rub": 6200.0
+    },
+    {
+      "id": "SPB-20260512-0012",
+      "pickup": "POLYUSTROVO",
+      "delivery": "PULKOVO",
+      "pickup_name": "Полюстрово / Пискарёвка",
+      "delivery_name": "Терминал «Пулково-Карго»",
+      "pickup_window": [
+        "2026-05-12T15:21",
+        "2026-05-12T16:51"
+      ],
+      "delivery_window": [
+        "2026-05-12T16:33",
+        "2026-05-12T18:03"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 50,
+      "volume_m3": 0.17,
+      "price_rub": 4400.0
+    },
+    {
+      "id": "SPB-20260512-0040",
+      "pickup": "PARNAS",
+      "delivery": "TEKHNOLOGICHESKY",
+      "pickup_name": "Хаб «Парнас»",
+      "delivery_name": "Технологический ин-т / Обводный",
+      "pickup_window": [
+        "2026-05-12T15:22",
+        "2026-05-12T16:52"
+      ],
+      "delivery_window": [
+        "2026-05-12T16:29",
+        "2026-05-12T17:59"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 1300,
+      "volume_m3": 5.46,
+      "price_rub": 6200.0
+    },
+    {
+      "id": "SPB-20260512-0007",
+      "pickup": "LESNAYA",
+      "delivery": "CHKALOVSKAYA",
+      "pickup_name": "Лесная / Выборгская",
+      "delivery_name": "Чкаловская / Крестовский",
+      "pickup_window": [
+        "2026-05-12T15:31",
+        "2026-05-12T17:01"
+      ],
+      "delivery_window": [
+        "2026-05-12T16:17",
+        "2026-05-12T17:17"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 3200,
+      "volume_m3": 10.36,
+      "price_rub": 1600.0
+    },
+    {
+      "id": "SPB-20260512-0035",
+      "pickup": "UDELNAYA",
+      "delivery": "MURINO",
+      "pickup_name": "Удельная / Пионерская",
+      "delivery_name": "Мурино / Девяткино",
+      "pickup_window": [
+        "2026-05-12T15:40",
+        "2026-05-12T17:10"
+      ],
+      "delivery_window": [
+        "2026-05-12T16:31",
+        "2026-05-12T17:31"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 20,
+      "volume_m3": 0.11,
+      "price_rub": 4200.0
+    },
+    {
+      "id": "SPB-20260512-0027",
+      "pickup": "POLYUSTROVO",
+      "delivery": "GRAZHDANSKY",
+      "pickup_name": "Полюстрово / Пискарёвка",
+      "delivery_name": "Гражданский пр. / Академическая",
+      "pickup_window": [
+        "2026-05-12T15:46",
+        "2026-05-12T16:31"
+      ],
+      "delivery_window": [
+        "2026-05-12T16:12",
+        "2026-05-12T17:42"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 20,
+      "volume_m3": 0.1,
+      "price_rub": 3900.0
+    },
+    {
+      "id": "SPB-20260512-0038",
+      "pickup": "PARNAS",
+      "delivery": "BUKHARESTSKAYA",
+      "pickup_name": "Хаб «Парнас»",
+      "delivery_name": "Бухарестская / Волковская",
+      "pickup_window": [
+        "2026-05-12T15:47",
+        "2026-05-12T16:32"
+      ],
+      "delivery_window": [
+        "2026-05-12T17:13",
+        "2026-05-12T17:58"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 450,
+      "volume_m3": 1.62,
+      "price_rub": 6700.0
+    },
+    {
+      "id": "SPB-20260512-0037",
+      "pickup": "SHUSHARY",
+      "delivery": "PROSVESHCHENIYA",
+      "pickup_name": "Хаб «Шушары»",
+      "delivery_name": "пр. Просвещения / Озерки",
+      "pickup_window": [
+        "2026-05-12T16:01",
+        "2026-05-12T17:31"
+      ],
+      "delivery_window": [
+        "2026-05-12T17:25",
+        "2026-05-12T18:55"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 250,
+      "volume_m3": 1.0,
+      "price_rub": 5800.0
+    },
+    {
+      "id": "SPB-20260512-0042",
+      "pickup": "POLYUSTROVO",
+      "delivery": "MURINO",
+      "pickup_name": "Полюстрово / Пискарёвка",
+      "delivery_name": "Мурино / Девяткино",
+      "pickup_window": [
+        "2026-05-12T16:02",
+        "2026-05-12T17:32"
+      ],
+      "delivery_window": [
+        "2026-05-12T16:46",
+        "2026-05-12T17:31"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 3200,
+      "volume_m3": 12.4,
+      "price_rub": 6300.0
+    },
+    {
+      "id": "SPB-20260512-0041",
+      "pickup": "LESNAYA",
+      "delivery": "PROLETARSKAYA",
+      "pickup_name": "Лесная / Выборгская",
+      "delivery_name": "Пролетарская / Обуховская",
+      "pickup_window": [
+        "2026-05-12T16:08",
+        "2026-05-12T16:53"
+      ],
+      "delivery_window": [
+        "2026-05-12T17:14",
+        "2026-05-12T17:59"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 250,
+      "volume_m3": 1.43,
+      "price_rub": 4000.0
+    },
+    {
+      "id": "SPB-20260512-0024",
+      "pickup": "KRASNOSELSKY",
+      "delivery": "CHERNAYA_RECHKA",
+      "pickup_name": "Юго-Запад / пр. Ветеранов",
+      "delivery_name": "Чёрная речка / Старая Деревня",
+      "pickup_window": [
+        "2026-05-12T16:23",
+        "2026-05-12T17:23"
+      ],
+      "delivery_window": [
+        "2026-05-12T17:45",
+        "2026-05-12T18:30"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 20,
+      "volume_m3": 0.1,
+      "price_rub": 4000.0
+    },
+    {
+      "id": "SPB-20260513-0044",
+      "pickup": "LESNAYA",
+      "delivery": "VASILEOSTROVSKAYA",
+      "pickup_name": "Лесная / Выборгская",
+      "delivery_name": "Васильевский остров (центр)",
+      "pickup_window": [
+        "2026-05-13T07:12",
+        "2026-05-13T08:12"
+      ],
+      "delivery_window": [
+        "2026-05-13T07:51",
+        "2026-05-13T08:51"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 1300,
+      "volume_m3": 6.47,
+      "price_rub": 1800.0
+    },
+    {
+      "id": "SPB-20260513-0046",
+      "pickup": "SHUSHARY",
+      "delivery": "RYBATSKOE",
+      "pickup_name": "Хаб «Шушары»",
+      "delivery_name": "Рыбацкое / Обухово",
+      "pickup_window": [
+        "2026-05-13T07:20",
+        "2026-05-13T08:50"
+      ],
+      "delivery_window": [
+        "2026-05-13T07:49",
+        "2026-05-13T09:19"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 50,
+      "volume_m3": 0.25,
+      "price_rub": 2200.0
+    },
+    {
+      "id": "SPB-20260513-0020",
+      "pickup": "SHUSHARY",
+      "delivery": "VOSSTANIYA",
+      "pickup_name": "Хаб «Шушары»",
+      "delivery_name": "пл. Восстания / Московский вокзал",
+      "pickup_window": [
+        "2026-05-13T07:31",
+        "2026-05-13T09:01"
+      ],
+      "delivery_window": [
+        "2026-05-13T08:55",
+        "2026-05-13T10:25"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 2200,
+      "volume_m3": 8.66,
+      "price_rub": 2400.0
+    },
+    {
+      "id": "SPB-20260513-0026",
+      "pickup": "LADOZHSKAYA",
+      "delivery": "CHERNYSHEVSKAYA",
+      "pickup_name": "Ладожская / Ржевка",
+      "delivery_name": "Чернышевская / Таврический",
+      "pickup_window": [
+        "2026-05-13T07:34",
+        "2026-05-13T09:04"
+      ],
+      "delivery_window": [
+        "2026-05-13T08:11",
+        "2026-05-13T09:41"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 800,
+      "volume_m3": 2.35,
+      "price_rub": 4800.0
+    },
+    {
+      "id": "SPB-20260513-0002",
+      "pickup": "BUKHARESTSKAYA",
+      "delivery": "LENINSKY",
+      "pickup_name": "Бухарестская / Волковская",
+      "delivery_name": "Ленинский проспект",
+      "pickup_window": [
+        "2026-05-13T08:05",
+        "2026-05-13T08:50"
+      ],
+      "delivery_window": [
+        "2026-05-13T09:15",
+        "2026-05-13T10:00"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 2200,
+      "volume_m3": 11.22,
+      "price_rub": 5300.0
+    },
+    {
+      "id": "SPB-20260513-0049",
+      "pickup": "PULKOVO",
+      "delivery": "PARNAS",
+      "pickup_name": "Терминал «Пулково-Карго»",
+      "delivery_name": "Хаб «Парнас»",
+      "pickup_window": [
+        "2026-05-13T08:15",
+        "2026-05-13T09:00"
+      ],
+      "delivery_window": [
+        "2026-05-13T09:24",
+        "2026-05-13T10:54"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 20,
+      "volume_m3": 0.11,
+      "price_rub": 4000.0
+    },
+    {
+      "id": "SPB-20260513-0033",
+      "pickup": "YANINO",
+      "delivery": "AVTOVO",
+      "pickup_name": "Хаб «Янино»",
+      "delivery_name": "Автово / Морской порт",
+      "pickup_window": [
+        "2026-05-13T08:22",
+        "2026-05-13T09:07"
+      ],
+      "delivery_window": [
+        "2026-05-13T09:45",
+        "2026-05-13T11:15"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 1300,
+      "volume_m3": 6.13,
+      "price_rub": 1900.0
+    },
+    {
+      "id": "SPB-20260513-0048",
+      "pickup": "BUKHARESTSKAYA",
+      "delivery": "LENINSKY",
+      "pickup_name": "Бухарестская / Волковская",
+      "delivery_name": "Ленинский проспект",
+      "pickup_window": [
+        "2026-05-13T08:24",
+        "2026-05-13T09:54"
+      ],
+      "delivery_window": [
+        "2026-05-13T09:29",
+        "2026-05-13T10:59"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 3200,
+      "volume_m3": 14.29,
+      "price_rub": 4500.0
+    },
+    {
+      "id": "SPB-20260513-0053",
+      "pickup": "POLYUSTROVO",
+      "delivery": "LESNAYA",
+      "pickup_name": "Полюстрово / Пискарёвка",
+      "delivery_name": "Лесная / Выборгская",
+      "pickup_window": [
+        "2026-05-13T08:26",
+        "2026-05-13T09:26"
+      ],
+      "delivery_window": [
+        "2026-05-13T09:19",
+        "2026-05-13T10:19"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 3200,
+      "volume_m3": 11.35,
+      "price_rub": 3300.0
+    },
+    {
+      "id": "SPB-20260513-0004",
+      "pickup": "RYBATSKOE",
+      "delivery": "KUPCHINO",
+      "pickup_name": "Рыбацкое / Обухово",
+      "delivery_name": "Купчино",
+      "pickup_window": [
+        "2026-05-13T08:27",
+        "2026-05-13T09:57"
+      ],
+      "delivery_window": [
+        "2026-05-13T09:17",
+        "2026-05-13T10:17"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 450,
+      "volume_m3": 1.42,
+      "price_rub": 3400.0
+    },
+    {
+      "id": "SPB-20260513-0040",
+      "pickup": "YANINO",
+      "delivery": "KOMENDANTSKY",
+      "pickup_name": "Хаб «Янино»",
+      "delivery_name": "Комендантский проспект",
+      "pickup_window": [
+        "2026-05-13T08:54",
+        "2026-05-13T10:24"
+      ],
+      "delivery_window": [
+        "2026-05-13T10:23",
+        "2026-05-13T11:08"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 1300,
+      "volume_m3": 8.44,
+      "price_rub": 6100.0
+    },
+    {
+      "id": "SPB-20260513-0045",
+      "pickup": "MURINO",
+      "delivery": "CHERNYSHEVSKAYA",
+      "pickup_name": "Мурино / Девяткино",
+      "delivery_name": "Чернышевская / Таврический",
+      "pickup_window": [
+        "2026-05-13T09:29",
+        "2026-05-13T10:29"
+      ],
+      "delivery_window": [
+        "2026-05-13T10:34",
+        "2026-05-13T11:19"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 120,
+      "volume_m3": 0.49,
+      "price_rub": 1800.0
+    },
+    {
+      "id": "SPB-20260513-0024",
+      "pickup": "PULKOVO",
+      "delivery": "FINLYANDSKY",
+      "pickup_name": "Терминал «Пулково-Карго»",
+      "delivery_name": "пл. Ленина / Финляндский",
+      "pickup_window": [
+        "2026-05-13T10:03",
+        "2026-05-13T11:03"
+      ],
+      "delivery_window": [
+        "2026-05-13T11:00",
+        "2026-05-13T12:30"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 250,
+      "volume_m3": 1.36,
+      "price_rub": 2700.0
+    },
+    {
+      "id": "SPB-20260513-0043",
+      "pickup": "SHUSHARY",
+      "delivery": "TEKHNOLOGICHESKY",
+      "pickup_name": "Хаб «Шушары»",
+      "delivery_name": "Технологический ин-т / Обводный",
+      "pickup_window": [
+        "2026-05-13T10:09",
+        "2026-05-13T10:54"
+      ],
+      "delivery_window": [
+        "2026-05-13T10:52",
+        "2026-05-13T11:37"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 250,
+      "volume_m3": 1.13,
+      "price_rub": 5500.0
+    },
+    {
+      "id": "SPB-20260513-0025",
+      "pickup": "PULKOVO",
+      "delivery": "KRASNOSELSKY",
+      "pickup_name": "Терминал «Пулково-Карго»",
+      "delivery_name": "Юго-Запад / пр. Ветеранов",
+      "pickup_window": [
+        "2026-05-13T10:11",
+        "2026-05-13T11:41"
+      ],
+      "delivery_window": [
+        "2026-05-13T10:48",
+        "2026-05-13T11:33"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 2200,
+      "volume_m3": 10.33,
+      "price_rub": 4900.0
+    },
+    {
+      "id": "SPB-20260513-0011",
+      "pickup": "POLYUSTROVO",
+      "delivery": "CHERNYSHEVSKAYA",
+      "pickup_name": "Полюстрово / Пискарёвка",
+      "delivery_name": "Чернышевская / Таврический",
+      "pickup_window": [
+        "2026-05-13T10:13",
+        "2026-05-13T10:58"
+      ],
+      "delivery_window": [
+        "2026-05-13T10:56",
+        "2026-05-13T12:26"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 120,
+      "volume_m3": 0.34,
+      "price_rub": 2300.0
+    },
+    {
+      "id": "SPB-20260513-0034",
+      "pickup": "KUDROVO",
+      "delivery": "YANINO",
+      "pickup_name": "Кудрово / МЕГА Дыбенко",
+      "delivery_name": "Хаб «Янино»",
+      "pickup_window": [
+        "2026-05-13T10:14",
+        "2026-05-13T10:59"
+      ],
+      "delivery_window": [
+        "2026-05-13T11:06",
+        "2026-05-13T12:36"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 2200,
+      "volume_m3": 9.82,
+      "price_rub": 1500.0
+    },
+    {
+      "id": "SPB-20260513-0009",
+      "pickup": "PARNAS",
+      "delivery": "PULKOVO",
+      "pickup_name": "Хаб «Парнас»",
+      "delivery_name": "Терминал «Пулково-Карго»",
+      "pickup_window": [
+        "2026-05-13T10:32",
+        "2026-05-13T12:02"
+      ],
+      "delivery_window": [
+        "2026-05-13T11:43",
+        "2026-05-13T12:43"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 1300,
+      "volume_m3": 8.02,
+      "price_rub": 2700.0
+    },
+    {
+      "id": "SPB-20260513-0003",
+      "pickup": "UDELNAYA",
+      "delivery": "MURINO",
+      "pickup_name": "Удельная / Пионерская",
+      "delivery_name": "Мурино / Девяткино",
+      "pickup_window": [
+        "2026-05-13T10:36",
+        "2026-05-13T12:06"
+      ],
+      "delivery_window": [
+        "2026-05-13T11:30",
+        "2026-05-13T12:30"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 2200,
+      "volume_m3": 8.4,
+      "price_rub": 4800.0
+    },
+    {
+      "id": "SPB-20260513-0017",
+      "pickup": "KUDROVO",
+      "delivery": "PROSVESHCHENIYA",
+      "pickup_name": "Кудрово / МЕГА Дыбенко",
+      "delivery_name": "пр. Просвещения / Озерки",
+      "pickup_window": [
+        "2026-05-13T10:48",
+        "2026-05-13T11:48"
+      ],
+      "delivery_window": [
+        "2026-05-13T11:55",
+        "2026-05-13T12:55"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 2200,
+      "volume_m3": 14.01,
+      "price_rub": 5100.0
+    },
+    {
+      "id": "SPB-20260513-0050",
+      "pickup": "PARNAS",
+      "delivery": "KUPCHINO",
+      "pickup_name": "Хаб «Парнас»",
+      "delivery_name": "Купчино",
+      "pickup_window": [
+        "2026-05-13T10:57",
+        "2026-05-13T12:27"
+      ],
+      "delivery_window": [
+        "2026-05-13T12:15",
+        "2026-05-13T13:15"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 250,
+      "volume_m3": 1.28,
+      "price_rub": 4800.0
+    },
+    {
+      "id": "SPB-20260513-0052",
+      "pickup": "VOSSTANIYA",
+      "delivery": "AVTOVO",
+      "pickup_name": "пл. Восстания / Московский вокзал",
+      "delivery_name": "Автово / Морской порт",
+      "pickup_window": [
+        "2026-05-13T11:27",
+        "2026-05-13T12:57"
+      ],
+      "delivery_window": [
+        "2026-05-13T12:22",
+        "2026-05-13T13:52"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 250,
+      "volume_m3": 1.6,
+      "price_rub": 3700.0
+    },
+    {
+      "id": "SPB-20260513-0005",
+      "pickup": "CHERNAYA_RECHKA",
+      "delivery": "KUPCHINO",
+      "pickup_name": "Чёрная речка / Старая Деревня",
+      "delivery_name": "Купчино",
+      "pickup_window": [
+        "2026-05-13T11:45",
+        "2026-05-13T12:45"
+      ],
+      "delivery_window": [
+        "2026-05-13T12:54",
+        "2026-05-13T13:39"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 2200,
+      "volume_m3": 8.76,
+      "price_rub": 4700.0
+    },
+    {
+      "id": "SPB-20260513-0038",
+      "pickup": "FINLYANDSKY",
+      "delivery": "VOSSTANIYA",
+      "pickup_name": "пл. Ленина / Финляндский",
+      "delivery_name": "пл. Восстания / Московский вокзал",
+      "pickup_window": [
+        "2026-05-13T11:56",
+        "2026-05-13T12:56"
+      ],
+      "delivery_window": [
+        "2026-05-13T12:32",
+        "2026-05-13T13:02"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 3200,
+      "volume_m3": 14.61,
+      "price_rub": 2600.0
+    },
+    {
+      "id": "SPB-20260513-0060",
+      "pickup": "KUPCHINO",
+      "delivery": "PROSVESHCHENIYA",
+      "pickup_name": "Купчино",
+      "delivery_name": "пр. Просвещения / Озерки",
+      "pickup_window": [
+        "2026-05-13T11:59",
+        "2026-05-13T12:44"
+      ],
+      "delivery_window": [
+        "2026-05-13T13:15",
+        "2026-05-13T13:45"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 1300,
+      "volume_m3": 4.15,
+      "price_rub": 3900.0
+    },
+    {
+      "id": "SPB-20260513-0023",
+      "pickup": "KUDROVO",
+      "delivery": "UDELNAYA",
+      "pickup_name": "Кудрово / МЕГА Дыбенко",
+      "delivery_name": "Удельная / Пионерская",
+      "pickup_window": [
+        "2026-05-13T12:19",
+        "2026-05-13T13:49"
+      ],
+      "delivery_window": [
+        "2026-05-13T13:27",
+        "2026-05-13T14:12"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 2200,
+      "volume_m3": 6.75,
+      "price_rub": 1800.0
+    },
+    {
+      "id": "SPB-20260513-0042",
+      "pickup": "YANINO",
+      "delivery": "NOVOCHERKASSKAYA",
+      "pickup_name": "Хаб «Янино»",
+      "delivery_name": "Новочеркасская / Охта",
+      "pickup_window": [
+        "2026-05-13T12:31",
+        "2026-05-13T13:16"
+      ],
+      "delivery_window": [
+        "2026-05-13T13:18",
+        "2026-05-13T13:48"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 1300,
+      "volume_m3": 5.96,
+      "price_rub": 3500.0
+    },
+    {
+      "id": "SPB-20260513-0055",
+      "pickup": "PARNAS",
+      "delivery": "CHKALOVSKAYA",
+      "pickup_name": "Хаб «Парнас»",
+      "delivery_name": "Чкаловская / Крестовский",
+      "pickup_window": [
+        "2026-05-13T13:09",
+        "2026-05-13T14:09"
+      ],
+      "delivery_window": [
+        "2026-05-13T14:13",
+        "2026-05-13T14:43"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 3200,
+      "volume_m3": 10.03,
+      "price_rub": 2100.0
+    },
+    {
+      "id": "SPB-20260513-0037",
+      "pickup": "KUDROVO",
+      "delivery": "PROLETARSKAYA",
+      "pickup_name": "Кудрово / МЕГА Дыбенко",
+      "delivery_name": "Пролетарская / Обуховская",
+      "pickup_window": [
+        "2026-05-13T13:24",
+        "2026-05-13T14:24"
+      ],
+      "delivery_window": [
+        "2026-05-13T13:59",
+        "2026-05-13T15:29"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 1300,
+      "volume_m3": 5.86,
+      "price_rub": 6500.0
+    },
+    {
+      "id": "SPB-20260513-0014",
+      "pickup": "RYBATSKOE",
+      "delivery": "BEGOVAYA",
+      "pickup_name": "Рыбацкое / Обухово",
+      "delivery_name": "Беговая / Лахта",
+      "pickup_window": [
+        "2026-05-13T13:29",
+        "2026-05-13T14:14"
+      ],
+      "delivery_window": [
+        "2026-05-13T14:38",
+        "2026-05-13T15:23"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 3200,
+      "volume_m3": 14.68,
+      "price_rub": 1800.0
+    },
+    {
+      "id": "SPB-20260513-0021",
+      "pickup": "RYBATSKOE",
+      "delivery": "PL_ANEVSKOGO",
+      "pickup_name": "Рыбацкое / Обухово",
+      "delivery_name": "пл. Александра Невского",
+      "pickup_window": [
+        "2026-05-13T13:30",
+        "2026-05-13T15:00"
+      ],
+      "delivery_window": [
+        "2026-05-13T14:14",
+        "2026-05-13T14:44"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 450,
+      "volume_m3": 1.64,
+      "price_rub": 4700.0
+    },
+    {
+      "id": "SPB-20260513-0029",
+      "pickup": "SHUSHARY",
+      "delivery": "KOMENDANTSKY",
+      "pickup_name": "Хаб «Шушары»",
+      "delivery_name": "Комендантский проспект",
+      "pickup_window": [
+        "2026-05-13T13:46",
+        "2026-05-13T14:46"
+      ],
+      "delivery_window": [
+        "2026-05-13T14:54",
+        "2026-05-13T15:54"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 800,
+      "volume_m3": 2.77,
+      "price_rub": 2100.0
+    },
+    {
+      "id": "SPB-20260513-0027",
+      "pickup": "POLYUSTROVO",
+      "delivery": "PETRODVORETS",
+      "pickup_name": "Полюстрово / Пискарёвка",
+      "delivery_name": "Стрельна / Петергофское ш.",
+      "pickup_window": [
+        "2026-05-13T13:47",
+        "2026-05-13T14:47"
+      ],
+      "delivery_window": [
+        "2026-05-13T15:15",
+        "2026-05-13T16:45"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 3200,
+      "volume_m3": 13.28,
+      "price_rub": 5800.0
+    },
+    {
+      "id": "SPB-20260513-0013",
+      "pickup": "VASILEOSTROVSKAYA",
+      "delivery": "AVTOVO",
+      "pickup_name": "Васильевский остров (центр)",
+      "delivery_name": "Автово / Морской порт",
+      "pickup_window": [
+        "2026-05-13T13:51",
+        "2026-05-13T15:21"
+      ],
+      "delivery_window": [
+        "2026-05-13T14:47",
+        "2026-05-13T15:17"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 20,
+      "volume_m3": 0.1,
+      "price_rub": 1500.0
+    },
+    {
+      "id": "SPB-20260513-0036",
+      "pickup": "PULKOVO",
+      "delivery": "NOVOCHERKASSKAYA",
+      "pickup_name": "Терминал «Пулково-Карго»",
+      "delivery_name": "Новочеркасская / Охта",
+      "pickup_window": [
+        "2026-05-13T14:09",
+        "2026-05-13T14:54"
+      ],
+      "delivery_window": [
+        "2026-05-13T15:12",
+        "2026-05-13T16:12"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 20,
+      "volume_m3": 0.11,
+      "price_rub": 5500.0
+    },
+    {
+      "id": "SPB-20260513-0019",
+      "pickup": "LADOZHSKAYA",
+      "delivery": "KOMENDANTSKY",
+      "pickup_name": "Ладожская / Ржевка",
+      "delivery_name": "Комендантский проспект",
+      "pickup_window": [
+        "2026-05-13T14:13",
+        "2026-05-13T15:43"
+      ],
+      "delivery_window": [
+        "2026-05-13T15:00",
+        "2026-05-13T16:00"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 250,
+      "volume_m3": 1.03,
+      "price_rub": 3500.0
+    },
+    {
+      "id": "SPB-20260513-0057",
+      "pickup": "NARVSKAYA",
+      "delivery": "PARNAS",
+      "pickup_name": "Нарвская / Балтийская",
+      "delivery_name": "Хаб «Парнас»",
+      "pickup_window": [
+        "2026-05-13T14:13",
+        "2026-05-13T15:43"
+      ],
+      "delivery_window": [
+        "2026-05-13T15:17",
+        "2026-05-13T15:47"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 20,
+      "volume_m3": 0.1,
+      "price_rub": 3400.0
+    },
+    {
+      "id": "SPB-20260513-0030",
+      "pickup": "RYBATSKOE",
+      "delivery": "PL_ANEVSKOGO",
+      "pickup_name": "Рыбацкое / Обухово",
+      "delivery_name": "пл. Александра Невского",
+      "pickup_window": [
+        "2026-05-13T14:39",
+        "2026-05-13T15:24"
+      ],
+      "delivery_window": [
+        "2026-05-13T15:38",
+        "2026-05-13T16:08"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 3200,
+      "volume_m3": 11.9,
+      "price_rub": 4200.0
+    },
+    {
+      "id": "SPB-20260513-0007",
+      "pickup": "POLYUSTROVO",
+      "delivery": "PREDPORTOVAYA",
+      "pickup_name": "Полюстрово / Пискарёвка",
+      "delivery_name": "Депо «Предпортовая»",
+      "pickup_window": [
+        "2026-05-13T14:40",
+        "2026-05-13T15:40"
+      ],
+      "delivery_window": [
+        "2026-05-13T15:49",
+        "2026-05-13T16:34"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 1300,
+      "volume_m3": 4.64,
+      "price_rub": 3300.0
+    },
+    {
+      "id": "SPB-20260513-0032",
+      "pickup": "PULKOVO",
+      "delivery": "PL_ANEVSKOGO",
+      "pickup_name": "Терминал «Пулково-Карго»",
+      "delivery_name": "пл. Александра Невского",
+      "pickup_window": [
+        "2026-05-13T14:46",
+        "2026-05-13T15:46"
+      ],
+      "delivery_window": [
+        "2026-05-13T15:50",
+        "2026-05-13T16:50"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 120,
+      "volume_m3": 0.4,
+      "price_rub": 3000.0
+    },
+    {
+      "id": "SPB-20260513-0016",
+      "pickup": "RYBATSKOE",
+      "delivery": "KUPCHINO",
+      "pickup_name": "Рыбацкое / Обухово",
+      "delivery_name": "Купчино",
+      "pickup_window": [
+        "2026-05-13T14:52",
+        "2026-05-13T16:22"
+      ],
+      "delivery_window": [
+        "2026-05-13T15:29",
+        "2026-05-13T16:59"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 3200,
+      "volume_m3": 13.62,
+      "price_rub": 2700.0
+    },
+    {
+      "id": "SPB-20260513-0012",
+      "pickup": "BUKHARESTSKAYA",
+      "delivery": "YANINO",
+      "pickup_name": "Бухарестская / Волковская",
+      "delivery_name": "Хаб «Янино»",
+      "pickup_window": [
+        "2026-05-13T14:54",
+        "2026-05-13T15:54"
+      ],
+      "delivery_window": [
+        "2026-05-13T16:01",
+        "2026-05-13T17:01"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 2200,
+      "volume_m3": 12.72,
+      "price_rub": 5900.0
+    },
+    {
+      "id": "SPB-20260513-0035",
+      "pickup": "PULKOVO",
+      "delivery": "PL_ANEVSKOGO",
+      "pickup_name": "Терминал «Пулково-Карго»",
+      "delivery_name": "пл. Александра Невского",
+      "pickup_window": [
+        "2026-05-13T14:55",
+        "2026-05-13T15:55"
+      ],
+      "delivery_window": [
+        "2026-05-13T16:01",
+        "2026-05-13T17:01"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 50,
+      "volume_m3": 0.16,
+      "price_rub": 2700.0
+    },
+    {
+      "id": "SPB-20260513-0015",
+      "pickup": "PARNAS",
+      "delivery": "NOVOCHERKASSKAYA",
+      "pickup_name": "Хаб «Парнас»",
+      "delivery_name": "Новочеркасская / Охта",
+      "pickup_window": [
+        "2026-05-13T14:56",
+        "2026-05-13T15:41"
+      ],
+      "delivery_window": [
+        "2026-05-13T16:01",
+        "2026-05-13T17:01"
+      ],
+      "loading_min": 12,
+      "unloading_min": 9,
+      "weight_kg": 800,
+      "volume_m3": 3.76,
+      "price_rub": 2800.0
+    },
+    {
+      "id": "SPB-20260513-0059",
+      "pickup": "POLYUSTROVO",
+      "delivery": "RYBATSKOE",
+      "pickup_name": "Полюстрово / Пискарёвка",
+      "delivery_name": "Рыбацкое / Обухово",
+      "pickup_window": [
+        "2026-05-13T14:57",
+        "2026-05-13T15:57"
+      ],
+      "delivery_window": [
+        "2026-05-13T15:57",
+        "2026-05-13T16:57"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 120,
+      "volume_m3": 0.43,
+      "price_rub": 3000.0
+    },
+    {
+      "id": "SPB-20260513-0001",
+      "pickup": "PULKOVO",
+      "delivery": "LENINSKY",
+      "pickup_name": "Терминал «Пулково-Карго»",
+      "delivery_name": "Ленинский проспект",
+      "pickup_window": [
+        "2026-05-13T14:59",
+        "2026-05-13T16:29"
+      ],
+      "delivery_window": [
+        "2026-05-13T15:44",
+        "2026-05-13T16:29"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 450,
+      "volume_m3": 1.49,
+      "price_rub": 5100.0
+    },
+    {
+      "id": "SPB-20260513-0018",
+      "pickup": "PARNAS",
+      "delivery": "VASILEOSTROVSKAYA",
+      "pickup_name": "Хаб «Парнас»",
+      "delivery_name": "Васильевский остров (центр)",
+      "pickup_window": [
+        "2026-05-13T15:13",
+        "2026-05-13T16:43"
+      ],
+      "delivery_window": [
+        "2026-05-13T16:20",
+        "2026-05-13T16:50"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 3200,
+      "volume_m3": 17.02,
+      "price_rub": 5400.0
+    },
+    {
+      "id": "SPB-20260513-0028",
+      "pickup": "PARNAS",
+      "delivery": "BEGOVAYA",
+      "pickup_name": "Хаб «Парнас»",
+      "delivery_name": "Беговая / Лахта",
+      "pickup_window": [
+        "2026-05-13T15:28",
+        "2026-05-13T16:28"
+      ],
+      "delivery_window": [
+        "2026-05-13T16:14",
+        "2026-05-13T17:14"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 450,
+      "volume_m3": 1.95,
+      "price_rub": 3100.0
+    },
+    {
+      "id": "SPB-20260513-0041",
+      "pickup": "RYBATSKOE",
+      "delivery": "KOLPINO",
+      "pickup_name": "Рыбацкое / Обухово",
+      "delivery_name": "Колпино (промзона)",
+      "pickup_window": [
+        "2026-05-13T15:28",
+        "2026-05-13T16:28"
+      ],
+      "delivery_window": [
+        "2026-05-13T15:57",
+        "2026-05-13T16:42"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 120,
+      "volume_m3": 0.36,
+      "price_rub": 2700.0
+    },
+    {
+      "id": "SPB-20260513-0051",
+      "pickup": "PREDPORTOVAYA",
+      "delivery": "VOSSTANIYA",
+      "pickup_name": "Депо «Предпортовая»",
+      "delivery_name": "пл. Восстания / Московский вокзал",
+      "pickup_window": [
+        "2026-05-13T15:31",
+        "2026-05-13T17:01"
+      ],
+      "delivery_window": [
+        "2026-05-13T16:24",
+        "2026-05-13T17:24"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 50,
+      "volume_m3": 0.27,
+      "price_rub": 6600.0
+    },
+    {
+      "id": "SPB-20260513-0058",
+      "pickup": "PREDPORTOVAYA",
+      "delivery": "POLYUSTROVO",
+      "pickup_name": "Депо «Предпортовая»",
+      "delivery_name": "Полюстрово / Пискарёвка",
+      "pickup_window": [
+        "2026-05-13T15:35",
+        "2026-05-13T16:35"
+      ],
+      "delivery_window": [
+        "2026-05-13T17:01",
+        "2026-05-13T17:31"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 3200,
+      "volume_m3": 20.78,
+      "price_rub": 2300.0
+    },
+    {
+      "id": "SPB-20260513-0054",
+      "pickup": "POLYUSTROVO",
+      "delivery": "KUDROVO",
+      "pickup_name": "Полюстрово / Пискарёвка",
+      "delivery_name": "Кудрово / МЕГА Дыбенко",
+      "pickup_window": [
+        "2026-05-13T15:37",
+        "2026-05-13T16:37"
+      ],
+      "delivery_window": [
+        "2026-05-13T16:30",
+        "2026-05-13T17:15"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 3200,
+      "volume_m3": 20.13,
+      "price_rub": 4900.0
+    },
+    {
+      "id": "SPB-20260513-0031",
+      "pickup": "PARNAS",
+      "delivery": "KRASNOSELSKY",
+      "pickup_name": "Хаб «Парнас»",
+      "delivery_name": "Юго-Запад / пр. Ветеранов",
+      "pickup_window": [
+        "2026-05-13T15:57",
+        "2026-05-13T17:27"
+      ],
+      "delivery_window": [
+        "2026-05-13T17:21",
+        "2026-05-13T18:21"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 3200,
+      "volume_m3": 14.04,
+      "price_rub": 3400.0
+    },
+    {
+      "id": "SPB-20260513-0010",
+      "pickup": "BUKHARESTSKAYA",
+      "delivery": "SENNAYA",
+      "pickup_name": "Бухарестская / Волковская",
+      "delivery_name": "Сенная площадь",
+      "pickup_window": [
+        "2026-05-13T15:59",
+        "2026-05-13T16:44"
+      ],
+      "delivery_window": [
+        "2026-05-13T16:31",
+        "2026-05-13T18:01"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 120,
+      "volume_m3": 0.5,
+      "price_rub": 4400.0
+    },
+    {
+      "id": "SPB-20260513-0056",
+      "pickup": "PARNAS",
+      "delivery": "VASILEOSTROVSKAYA",
+      "pickup_name": "Хаб «Парнас»",
+      "delivery_name": "Васильевский остров (центр)",
+      "pickup_window": [
+        "2026-05-13T16:00",
+        "2026-05-13T17:00"
+      ],
+      "delivery_window": [
+        "2026-05-13T17:04",
+        "2026-05-13T18:04"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 3200,
+      "volume_m3": 19.75,
+      "price_rub": 5700.0
+    },
+    {
+      "id": "SPB-20260513-0006",
+      "pickup": "SHUSHARY",
+      "delivery": "PARNAS",
+      "pickup_name": "Хаб «Шушары»",
+      "delivery_name": "Хаб «Парнас»",
+      "pickup_window": [
+        "2026-05-13T16:08",
+        "2026-05-13T16:53"
+      ],
+      "delivery_window": [
+        "2026-05-13T17:31",
+        "2026-05-13T19:01"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 3200,
+      "volume_m3": 13.56,
+      "price_rub": 6100.0
+    },
+    {
+      "id": "SPB-20260513-0039",
+      "pickup": "PREDPORTOVAYA",
+      "delivery": "GRAZHDANSKY",
+      "pickup_name": "Депо «Предпортовая»",
+      "delivery_name": "Гражданский пр. / Академическая",
+      "pickup_window": [
+        "2026-05-13T16:16",
+        "2026-05-13T17:01"
+      ],
+      "delivery_window": [
+        "2026-05-13T17:53",
+        "2026-05-13T18:23"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 250,
+      "volume_m3": 0.75,
+      "price_rub": 6700.0
+    },
+    {
+      "id": "SPB-20260513-0008",
+      "pickup": "POLYUSTROVO",
+      "delivery": "BOLSHEVIKOV",
+      "pickup_name": "Полюстрово / Пискарёвка",
+      "delivery_name": "пр. Большевиков / Дыбенко",
+      "pickup_window": [
+        "2026-05-13T16:28",
+        "2026-05-13T17:28"
+      ],
+      "delivery_window": [
+        "2026-05-13T17:04",
+        "2026-05-13T17:49"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 120,
+      "volume_m3": 0.4,
+      "price_rub": 6500.0
+    },
+    {
+      "id": "SPB-20260513-0022",
+      "pickup": "PARNAS",
+      "delivery": "TEKHNOLOGICHESKY",
+      "pickup_name": "Хаб «Парнас»",
+      "delivery_name": "Технологический ин-т / Обводный",
+      "pickup_window": [
+        "2026-05-13T16:34",
+        "2026-05-13T17:34"
+      ],
+      "delivery_window": [
+        "2026-05-13T18:07",
+        "2026-05-13T18:37"
+      ],
+      "loading_min": 18,
+      "unloading_min": 15,
+      "weight_kg": 2200,
+      "volume_m3": 13.33,
+      "price_rub": 5100.0
+    },
+    {
+      "id": "SPB-20260513-0047",
+      "pickup": "SHUSHARY",
+      "delivery": "PARNAS",
+      "pickup_name": "Хаб «Шушары»",
+      "delivery_name": "Хаб «Парнас»",
+      "pickup_window": [
+        "2026-05-13T16:43",
+        "2026-05-13T18:13"
+      ],
+      "delivery_window": [
+        "2026-05-13T18:05",
+        "2026-05-13T18:50"
+      ],
+      "loading_min": 8,
+      "unloading_min": 5,
+      "weight_kg": 250,
+      "volume_m3": 0.9,
+      "price_rub": 5300.0
+    }
+  ]
+}
